@@ -1,6 +1,6 @@
 # BSD-000 — Behavior specification
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.2.0 | Status: merged baseline revision — approval pending
 
 Baseline: merged PRD and SAD. Each behavior links a functional requirement, applicable rules and product acceptance. Gherkin scenarios document concrete alternative conditions; TSD will define fixtures, executable step definitions and additional assertions. Numeric errors will be allocated in the technical catalog.
 
@@ -21,3 +21,5 @@ Baseline: merged PRD and SAD. Each behavior links a functional requirement, appl
 RNFs retain their planned verification in PRD-002. TSD will expand persistence, concurrency, accessibility, security, performance and platform contracts. Behavior scenarios do not replace these tests.
 
 [Español](../es/03-behavior/BSD-000-behavior-specification.md)
+
+History: 0.1.0 — 2026-12-16, PR #4 merged; 0.2.0 — concrete scenarios, review pending.

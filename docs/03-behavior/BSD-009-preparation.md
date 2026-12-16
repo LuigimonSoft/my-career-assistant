@@ -1,6 +1,6 @@
 # BSD-009 — Interview preparation
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.2.0 | Status: merged baseline revision — approval pending
 
 Primary actor: candidate; external systems act through authorized adapters where applicable. Scenarios specified, not executed.
 
@@ -23,8 +23,8 @@ Feature: Prepare interview materials
     When candidate edits pitch, technical and behavioral questions, answers and notes
     Then materials are saved with context and remain editable offline
   @BDD-09-001-02
-  Scenario: Alternative or failure
-    Given interview or vacancy exists
+  Scenario: Preserve local drafts with invalid context
+    Given a local draft exists and the selected interview or vacancy does not exist
     When the candidate attempts to save preparation notes for a nonexistent interview or vacancy
     Then the invalid context is rejected and existing local drafts are preserved
 ```
@@ -48,10 +48,12 @@ Feature: Request optional AI help
     When candidate grants or denies consent and requests preparation
     Then with consent suggestions remain editable and require review; without consent manual preparation works and no candidate data is sent
   @BDD-09-002-02
-  Scenario: Alternative or failure
-    Given candidate has reviewed the proposed minimum data payload
+  Scenario: Preserve draft after AI timeout
+    Given the candidate has a local draft and reviewed the proposed minimum payload
     When the AI provider times out after the candidate consents to the reviewed payload
     Then the local draft remains available and no unsupported claim is confirmed
 ```
 
 [Español](../es/03-behavior/BSD-009-preparation.md)
+
+History: 0.1.0 — 2026-12-16, PR #4 merged; 0.2.0 — concrete scenarios, review pending.

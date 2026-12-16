@@ -1,6 +1,6 @@
 # BSD-010 — Seguimiento y métricas
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.2.0 | Estado: revisión de línea base integrada — aprobación pendiente
 
 Actor principal: candidato; los servicios externos actúan mediante adaptadores autorizados cuando corresponda. Escenarios especificados, no ejecutados.
 
@@ -24,8 +24,8 @@ Característica: Registrar seguimiento
     Cuando el candidato registra comunicación, nota, acción o feedback
     Entonces el registro queda vinculado al contexto y recuperable sin conexión
   @BDD-10-001-02
-  Escenario: Alternativa o fallo
-    Dado existe contexto de candidatura o entrevista
+  Escenario: Rechazar contexto de seguimiento inexistente
+    Dado existen notas previas y no existe candidatura destino
     Cuando el candidato intenta guardar nota vinculada a candidatura inexistente
     Entonces se rechaza referencia inválida y notas anteriores permanecen intactas
 ```
@@ -50,10 +50,12 @@ Característica: Calcular métricas
     Cuando el candidato selecciona período de informe
     Entonces conteos y tasas reflejan registros con rango de fechas y denominadores definidos
   @BDD-10-002-02
-  Escenario: Alternativa o fallo
-    Dado existen candidaturas y entrevistas guardadas
+  Escenario: Mostrar tasa indefinida
+    Dado existen registros guardados fuera del período seleccionado
     Cuando el candidato selecciona período con cero candidaturas
     Entonces la tasa con denominador cero se muestra como no aplicable
 ```
 
 [English](../../03-behavior/BSD-010-follow-up.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #4 integrado; 0.2.0 — escenarios concretos, revisión pendiente.
