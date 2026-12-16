@@ -19,4 +19,9 @@ Status: draft. Changes require owner approval before merge into main.
 - [Contribution process](../CONTRIBUTING.md)
 - [Agent instructions](../AGENTS.md)
 
-All documentation is Markdown. English is proposed for repository documentation; application localization is EN/ES/FR with English fallback.
+All documentation is Markdown.
+
+## Language policy
+English is the canonical documentation language. Maintain a Spanish translation in `docs/es/` for every Markdown document, mirroring paths under `docs/` (root documents are mirrored directly under `docs/es/`, with the root README named `PROJECT-README.md` to avoid collision with the documentation index). Keep document IDs, versions, approval status, code identifiers and technical contracts identical. Update both languages in the same pull request; English prevails if discrepancies arise. Application localization remains independent (EN/ES/FR).
+
+[Español](es/README.md)
