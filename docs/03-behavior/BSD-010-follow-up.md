@@ -25,8 +25,8 @@ Feature: Record follow-up
   @BDD-10-001-02
   Scenario: Alternative or failure
     Given application or interview context exists
-    When the described alternative or failure condition occurs
-    Then invalid reference is rejected; failed save does not erase prior notes
+    When the candidate attempts to save a note linked to a nonexistent application
+    Then the invalid reference is rejected and prior notes remain unchanged
 ```
 
 ## BEH-10-002 — Calculate metrics
@@ -50,8 +50,8 @@ Feature: Calculate metrics
   @BDD-10-002-02
   Scenario: Alternative or failure
     Given stored applications and interviews exist
-    When the described alternative or failure condition occurs
-    Then zero denominator displays not applicable, not a fabricated percentage
+    When the candidate selects a period containing zero applications
+    Then the rate with zero denominator is shown as not applicable
 ```
 
 [Español](../es/03-behavior/BSD-010-follow-up.md)

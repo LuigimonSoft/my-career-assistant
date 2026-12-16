@@ -2,7 +2,7 @@
 
 Versión: 0.1.0 | Estado: borrador — revisión requerida
 
-Base: PRD y SAD integrados. Cada comportamiento enlaza un requisito funcional, reglas aplicables y aceptación de producto. Los escenarios Gherkin son especificaciones documentales; las alternativas requieren concretar condiciones y datos de prueba en TSD antes de ser ejecutables. Los errores numéricos se asignarán en el catálogo técnico.
+Base: PRD y SAD integrados. Cada comportamiento enlaza un requisito funcional, reglas aplicables y aceptación de producto. Los escenarios Gherkin documentan condiciones alternativas concretas; TSD definirá fixtures, pasos ejecutables y aserciones adicionales. Los errores numéricos se asignarán en el catálogo técnico.
 
 ## Índice
 - [BSD-001 — Perfil profesional](BSD-001-profile.md)

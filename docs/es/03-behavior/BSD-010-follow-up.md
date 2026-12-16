@@ -26,8 +26,8 @@ Característica: Registrar seguimiento
   @BDD-10-001-02
   Escenario: Alternativa o fallo
     Dado existe contexto de candidatura o entrevista
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces se rechaza referencia inválida; fallo de guardado no borra notas previas
+    Cuando el candidato intenta guardar nota vinculada a candidatura inexistente
+    Entonces se rechaza referencia inválida y notas anteriores permanecen intactas
 ```
 
 ## BEH-10-002 — Calcular métricas
@@ -52,8 +52,8 @@ Característica: Calcular métricas
   @BDD-10-002-02
   Escenario: Alternativa o fallo
     Dado existen candidaturas y entrevistas guardadas
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces denominador cero muestra no aplicable, no porcentaje inventado
+    Cuando el candidato selecciona período con cero candidaturas
+    Entonces la tasa con denominador cero se muestra como no aplicable
 ```
 
 [English](../../03-behavior/BSD-010-follow-up.md)

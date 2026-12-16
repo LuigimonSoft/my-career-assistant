@@ -2,7 +2,7 @@
 
 Version: 0.1.0 | Status: Draft — review required
 
-Baseline: merged PRD and SAD. Each behavior links a functional requirement, applicable rules and product acceptance. Gherkin scenarios are documentary specifications; alternative conditions and test data must be made concrete in TSD before execution. Numeric errors will be allocated in the technical catalog.
+Baseline: merged PRD and SAD. Each behavior links a functional requirement, applicable rules and product acceptance. Gherkin scenarios document concrete alternative conditions; TSD will define fixtures, executable step definitions and additional assertions. Numeric errors will be allocated in the technical catalog.
 
 ## Index
 - [BSD-001 — Career profile](BSD-001-profile.md)

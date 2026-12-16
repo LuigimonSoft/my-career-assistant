@@ -25,8 +25,8 @@ Feature: Return safe errors
   @BDD-11-001-02
   Scenario: Alternative or failure
     Given a known failure occurs
-    When the described alternative or failure condition occurs
-    Then unknown internal failure maps to safe fallback without raw SQL or provider payload
+    When an unexpected database exception contains raw SQL and is returned to the application boundary
+    Then a safe fallback error is returned without raw SQL or provider payload
 ```
 
 ## BEH-11-002 — Audit and diagnose
@@ -50,8 +50,8 @@ Feature: Audit and diagnose
   @BDD-11-002-02
   Scenario: Alternative or failure
     Given material state change or failure occurs
-    When the described alternative or failure condition occurs
-    Then failed transaction leaves no success audit; no CV, notes, phones, emails or tokens in diagnostics
+    When a write transaction containing a candidate email fails before commit
+    Then no success audit exists and diagnostic logs contain no candidate email or sensitive payload
 ```
 
 ## BEH-11-003 — Select locale
@@ -75,8 +75,8 @@ Feature: Select locale
   @BDD-11-003-02
   Scenario: Alternative or failure
     Given system or browser locale preferences are available
-    When the described alternative or failure condition occurs
-    Then unsupported locale falls back to English if no supported preference; regional formatting remains separate
+    When the application starts with only unsupported locale preferences and no explicit preference
+    Then English messages are used and the numeric error code remains unchanged
 ```
 
 [Español](../es/03-behavior/BSD-011-foundations.md)
