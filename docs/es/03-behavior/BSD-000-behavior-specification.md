@@ -1,8 +1,8 @@
 # BSD-000 — Especificación de comportamiento
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.2.0 | Estado: revisión de línea base integrada — aprobación pendiente
 
-Base: PRD y SAD integrados. Cada comportamiento enlaza un requisito funcional, reglas aplicables y aceptación de producto. Los escenarios Gherkin son especificaciones documentales; las alternativas requieren concretar condiciones y datos de prueba en TSD antes de ser ejecutables. Los errores numéricos se asignarán en el catálogo técnico.
+Base: PRD y SAD integrados. Cada comportamiento enlaza un requisito funcional, reglas aplicables y aceptación de producto. Los escenarios Gherkin documentan condiciones alternativas concretas; TSD definirá fixtures, pasos ejecutables y aserciones adicionales. Los errores numéricos se asignarán en el catálogo técnico.
 
 ## Índice
 - [BSD-001 — Perfil profesional](BSD-001-profile.md)
@@ -21,3 +21,5 @@ Base: PRD y SAD integrados. Cada comportamiento enlaza un requisito funcional, r
 Los RNF conservan sus verificaciones previstas en PRD-002. TSD ampliará persistencia, concurrencia, accesibilidad, seguridad, rendimiento y contratos de plataforma. Los escenarios de comportamiento no sustituyen estas pruebas.
 
 [English](../../03-behavior/BSD-000-behavior-specification.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #4 integrado; 0.2.0 — escenarios concretos, revisión pendiente.

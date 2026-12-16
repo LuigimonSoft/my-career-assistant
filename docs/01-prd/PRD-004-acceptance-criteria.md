@@ -1,6 +1,6 @@
 # PRD-004 — Acceptance criteria
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.1.0 | Status: Merged baseline — PR #2
 
 Product acceptance scenarios, not executed tests. BSD/TSD will complete negative cases and detailed traceability; RNFs also have verification in PRD-002.
 
@@ -16,3 +16,5 @@ Product acceptance scenarios, not executed tests. BSD/TSD will complete negative
 | AC-08 | RNF-01, RNF-03, RF-01-002 | Given offline local edits, when restarting and injecting a failed write, then committed changes persist, failed changes roll back and historical snapshots remain intact. |
 
 [Español](../es/01-prd/PRD-004-acceptance-criteria.md)
+
+History: 0.1.0 — 2026-12-16, PR #2 (merged; status updated in governance review, no requirement change).

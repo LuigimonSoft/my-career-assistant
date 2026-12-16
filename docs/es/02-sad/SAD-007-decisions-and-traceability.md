@@ -1,19 +1,19 @@
 # SAD-007 — Decisiones y trazabilidad
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.2.0 | Estado: línea base integrada; revisión documental pendiente
 
 ## Registro ADR propuesto
 | ID | Decisión | Alternativa / consecuencia |
 |---|---|---|
-| ADR-001 | Monolito modular, fronteras hexagonales | Microservicios diferidos; despliegue local simple, exigir límites en CI. |
-| ADR-002 | IPC Tauri + Leptos WASM, Tokio nativo | Alternativa UI nativa; validar puente y async compatible navegador. |
-| ADR-003 | SQLite local, contratos repositorio PostgreSQL | Rechazar SQL directo en casos de uso; trabajo compatibilidad adaptadores. |
-| ADR-004 | Prueba de concepto rquery-orm antes de adopción | Extender ORM o adaptador temporal si faltan capacidades; aprobación propietario. |
-| ADR-005 | Separar adquisición JDE e identidad JISI | Rechazar tabla plana única; complejidad procedencia y revisión. |
-| ADR-006 | Errores numéricos tipados, logs estructurados, EN/ES/FR | Rechazar errores crudos; mantener catálogo y registro. |
-| ADR-007 | IA opcional consentida, alternativa manual | Rechazar IA obligatoria; núcleo offline sin dependencia remota. |
-| ADR-008 | Transacciones explícitas e instantáneas enviadas inmutables | Rechazar sobrescritura sin rastreo; política eliminación abierta. |
-Todos ADR propuestos, no aprobaciones de implementación. Archivos ADR detallados cuando decisiones requieran análisis profundo.
+| [ADR-001](../adr/ADR-001-modular-monolith.md) | Monolito modular, fronteras hexagonales | Microservicios diferidos; despliegue local simple, exigir límites en CI. |
+| [ADR-002](../adr/ADR-002-tauri-leptos-tokio.md) | IPC Tauri + Leptos WASM, Tokio nativo | Alternativa UI nativa; validar puente y async compatible navegador. |
+| [ADR-003](../adr/ADR-003-persistence-contracts.md) | SQLite local, contratos repositorio PostgreSQL | Rechazar SQL directo en casos de uso; trabajo compatibilidad adaptadores. |
+| [ADR-004](../adr/ADR-004-rquery-orm-poc.md) | Prueba de concepto rquery-orm antes de adopción | Extender ORM o adaptador temporal si faltan capacidades; aprobación propietario. |
+| [ADR-005](../adr/ADR-005-jde-jisi-boundaries.md) | Separar adquisición JDE e identidad JISI | Rechazar tabla plana única; complejidad procedencia y revisión. |
+| [ADR-006](../adr/ADR-006-errors-logs-i18n.md) | Errores numéricos tipados, logs estructurados, EN/ES/FR | Rechazar errores crudos; mantener catálogo y registro. |
+| [ADR-007](../adr/ADR-007-optional-ai.md) | IA opcional consentida, alternativa manual | Rechazar IA obligatoria; núcleo offline sin dependencia remota. |
+| [ADR-008](../adr/ADR-008-transactions-history.md) | Transacciones explícitas e instantáneas enviadas inmutables | Rechazar sobrescritura sin rastreo; política eliminación abierta. |
+Todos ADR propuestos, no aprobaciones de implementación. Los registros MADR individuales se mantienen en el [índice ADR](../adr/README.md).
 ## Trazabilidad
 | Requisito | Cobertura SAD |
 |---|---|
@@ -29,3 +29,5 @@ Todos ADR propuestos, no aprobaciones de implementación. Archivos ADR detallado
 Carencias ORM -> prueba concepto; falsas uniones identidad -> revisión/evidencia/corrección reversible; restricciones proveedores -> ingestión autorizada/manual; recordatorios offline -> prueba plataforma; privacidad IA -> consentimiento/minimización; divergencia traducción -> revisión bilingüe semántica, no solo IDs. Después BSD amplía comportamiento, DBD demuestra 5FN, TDD-SPEC define métodos/propiedades exactos, TSD define verificación ejecutable, RTM completa trazabilidad bidireccional.
 
 [English](../../02-sad/SAD-007-decisions-and-traceability.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #3 (integrado); 0.2.0 — 2026-12-16, revisión de gobernanza pendiente de aprobación. Licencia: propietaria provisional.

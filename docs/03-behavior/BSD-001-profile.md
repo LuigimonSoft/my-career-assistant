@@ -1,6 +1,6 @@
 # BSD-001 — Career profile
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.2.0 | Status: merged baseline revision — approval pending
 
 Primary actor: candidate; external systems act through authorized adapters where applicable. Scenarios specified, not executed.
 
@@ -23,10 +23,10 @@ Feature: Save confirmed facts
     When candidate enters experience, education, skills and languages
     Then valid confirmed facts are stored and can be read after restart
   @BDD-01-001-02
-  Scenario: Alternative or failure
-    Given Candidate has a local profile
-    When the described alternative or failure condition occurs
-    Then invalid dates or missing required fields are rejected without partial writes
+  Scenario: Reject reversed employment dates
+    Given the candidate has a local profile
+    When the candidate enters a start date of 2025-06-01 and an end date of 2024-06-01
+    Then the experience is rejected and no partial record is saved
 ```
 
 ## BEH-01-002 — Correct or delete facts
@@ -48,10 +48,12 @@ Feature: Correct or delete facts
     When candidate requests correction or deletion and confirms dependency warning
     Then profile changes while submitted snapshot stays unchanged under the current retention policy
   @BDD-01-002-02
-  Scenario: Alternative or failure
+  Scenario: Cancel deletion of a referenced fact
     Given a profile fact is referenced by a submitted resume
-    When the described alternative or failure condition occurs
-    Then cancelling warning leaves records unchanged; privacy erasure policy remains open
+    When the candidate requests deletion of the referenced fact and cancels the dependency warning
+    Then the profile and submitted resume remain unchanged
 ```
 
 [Español](../es/03-behavior/BSD-001-profile.md)
+
+History: 0.1.0 — 2026-12-16, PR #4 merged; 0.2.0 — concrete scenarios, review pending.

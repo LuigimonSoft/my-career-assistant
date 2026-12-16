@@ -1,6 +1,6 @@
 # BSD-007 — Candidaturas
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.2.0 | Estado: revisión de línea base integrada — aprobación pendiente
 
 Actor principal: candidato; los servicios externos actúan mediante adaptadores autorizados cuando corresponda. Escenarios especificados, no ejecutados.
 
@@ -24,10 +24,10 @@ Característica: Registrar vía de candidatura
     Cuando candidato registra candidatura
     Entonces candidatura referencia vacante y vía; vías legítimas distintas pueden coexistir
   @BDD-07-001-02
-  Escenario: Alternativa o fallo
-    Dado existen vacante canónica y vía seleccionada
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces duplicado de misma vía se señala y no se crea silenciosamente
+  Escenario: Advertir candidatura duplicada
+    Dado ya existe candidatura para vacante y vía seleccionada
+    Cuando el candidato intenta registrar segunda candidatura para misma vacante y vía
+    Entonces se muestra aviso de duplicado y no se crea segunda candidatura silenciosamente
 ```
 
 ## BEH-07-002 — Configurar etapas y registrar historial
@@ -74,3 +74,5 @@ Característica: Configurar etapas y registrar historial
 ```
 
 [English](../../03-behavior/BSD-007-applications.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #4 integrado; 0.2.0 — escenarios concretos, revisión pendiente.

@@ -1,6 +1,6 @@
 # SAD-006 — Ejecución y calidad
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.1.0 | Estado: línea base integrada — PR #3
 
 ## Ejecución y entrega
 Runtime nativo Tokio posee llamadas asíncronas proveedor y planificación; concurrencia acotada, timeouts, cancelación y backoff con jitter; aislar E/S bloqueante archivos/BD en workers apropiados. Comandos Tauri devuelven resultados tipados. Recordatorios locales de mejor esfuerzo sujetos a permisos SO y estado de ejecución; informar fallos detectables; no prometer entrega con aplicación cerrada hasta validar adaptador.
@@ -12,3 +12,5 @@ Pruebas unitarias dominio sin BD; aplicación usa fakes y reloj/generador ID iny
 Paquetes escritorio y firma/notarización requieren prueba plataforma. Validar primero macOS propuesto; Windows/Linux siguen objetivos. Matriz GitHub Actions prevista; secretos nunca en repositorio. Web/multiusuario, móvil y sync diferidos.
 
 [English](../../02-sad/SAD-006-runtime-and-quality.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #3 integrado; estado actualizado, sin cambio de requisitos.

@@ -1,6 +1,6 @@
 # PRD-001 — Requisitos funcionales
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.1.0 | Estado: línea base integrada — PR #2
 
 Los IDs se agrupan por capacidad MVP; los escenarios de verificación se amplían en BSD/TSD.
 
@@ -86,3 +86,5 @@ Los IDs se agrupan por capacidad MVP; los escenarios de verificación se amplía
 | RF-11-003 | Admitir EN/ES/FR, detectar idioma del sistema/navegador, respetar preferencia explícita admitida y usar inglés como respaldo. |
 
 [English](../../01-prd/PRD-001-functional-requirements.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #2 (integrado; estado actualizado en revisión de gobernanza, sin cambio de requisitos).

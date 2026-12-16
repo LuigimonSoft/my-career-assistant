@@ -1,9 +1,9 @@
 # ENG-010 — Controles de calidad
 
-Estado: borrador. Adopción de SonarQube solicitada por el propietario; umbrales propuestos.
+Estado: línea base integrada; revisión documental pendiente. Adopción de SonarQube solicitada por el propietario; umbrales propuestos.
 
 ## Política
-MCA permanece público para facilitar el análisis gratuito. Evaluar elegibilidad SonarQube Cloud Free/OSS y disponibilidad del analizador Rust en el plan elegido. Visibilidad pública no establece licencia de código abierto. Configurar proyecto y credenciales fuera de Git. No publicar tokens.
+MCA permanece público para facilitar el análisis gratuito. Evaluar elegibilidad SonarQube Cloud Free/OSS y disponibilidad del analizador Rust en el plan elegido. La licencia propietaria provisional se aplica; la visibilidad pública no establece licencia de código abierto. Configurar proyecto y credenciales fuera de Git. No publicar tokens.
 
 ## Controles propuestos
 - rustfmt y Clippy aprobados (advertencias prohibidas en código propio, excepciones documentadas).
@@ -27,3 +27,5 @@ Usar GitHub Actions con dependencias fijadas y revisadas. Generar cobertura Rust
 Todavía no hay código de aplicación, flujo CI, clave de proyecto SonarQube ni resultados de escaneo.
 
 [English](../../10-engineering/ENG-010-quality-gates.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #1 (integrado); 0.2.0 — 2026-12-16, revisión de gobernanza pendiente de aprobación. Licencia: propietaria provisional.

@@ -1,6 +1,6 @@
 # SAD-006 — Runtime and quality
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.1.0 | Status: Merged baseline — PR #3
 
 ## Runtime and delivery
 Native Tokio runtime owns async provider calls and scheduling; use bounded concurrency, timeouts, cancellation and backoff with jitter; isolate blocking file/database work on appropriate workers. Tauri commands return typed outcomes. Local reminders are best effort subject to OS permissions and running state; report detectable failures; do not promise delivery while application is closed until platform adapter validated.
@@ -12,3 +12,5 @@ Domain unit tests without database; application tests use fakes and injected clo
 Desktop release packages and signing/notarization strategy require platform proof. macOS-first validation proposed; Windows/Linux remain targets. GitHub Actions matrix planned; secrets never in repository. Web/multiuser, mobile and sync deferred.
 
 [Español](../es/02-sad/SAD-006-runtime-and-quality.md)
+
+History: 0.1.0 — 2026-12-16, PR #3 merged; status updated, no requirement change.

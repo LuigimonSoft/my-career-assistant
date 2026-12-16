@@ -1,6 +1,6 @@
 # BSD-007 — Applications
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.2.0 | Status: merged baseline revision — approval pending
 
 Primary actor: candidate; external systems act through authorized adapters where applicable. Scenarios specified, not executed.
 
@@ -23,10 +23,10 @@ Feature: Register application route
     When candidate records application
     Then application references vacancy and route; legitimate distinct routes may coexist
   @BDD-07-001-02
-  Scenario: Alternative or failure
-    Given canonical vacancy and selected route exist
-    When the described alternative or failure condition occurs
-    Then same route duplicate is flagged and not silently created
+  Scenario: Warn about duplicate application
+    Given an application already exists for the vacancy and selected route
+    When the candidate attempts to register a second application for the same vacancy and route
+    Then a duplicate warning is shown and no second application is silently created
 ```
 
 ## BEH-07-002 — Configure stages and track stage history
@@ -72,3 +72,5 @@ Feature: Configure stages and track stage history
 ```
 
 [Español](../es/03-behavior/BSD-007-applications.md)
+
+History: 0.1.0 — 2026-12-16, PR #4 merged; 0.2.0 — concrete scenarios, review pending.

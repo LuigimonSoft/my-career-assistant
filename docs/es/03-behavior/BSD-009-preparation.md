@@ -1,6 +1,6 @@
 # BSD-009 — Preparación de entrevistas
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.2.0 | Estado: revisión de línea base integrada — aprobación pendiente
 
 Actor principal: candidato; los servicios externos actúan mediante adaptadores autorizados cuando corresponda. Escenarios especificados, no ejecutados.
 
@@ -24,10 +24,10 @@ Característica: Preparar materiales de entrevista
     Cuando candidato edita discurso, preguntas técnicas y conductuales, respuestas y notas
     Entonces materiales se guardan con contexto y siguen editables offline
   @BDD-09-001-02
-  Escenario: Alternativa o fallo
-    Dado existe entrevista o vacante
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces contexto ausente se rechaza; borradores locales sobreviven fallo remoto
+  Escenario: Conservar borradores con contexto inválido
+    Dado existe borrador local y no existe entrevista o vacante seleccionada
+    Cuando el candidato intenta guardar notas de preparación para entrevista o vacante inexistente
+    Entonces se rechaza contexto inválido y se conservan borradores locales existentes
 ```
 
 ## BEH-09-002 — Solicitar ayuda IA opcional
@@ -50,10 +50,12 @@ Característica: Solicitar ayuda IA opcional
     Cuando candidato concede o deniega consentimiento y solicita preparación
     Entonces con consentimiento sugerencias editables requieren revisión; sin consentimiento funciona preparación manual y no se envían datos del candidato
   @BDD-09-002-02
-  Escenario: Alternativa o fallo
-    Dado candidato revisó datos mínimos propuestos
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces fallo proveedor conserva borrador; afirmaciones no sustentadas no se aceptan como hechos confirmados
+  Escenario: Conservar borrador tras timeout de IA
+    Dado el candidato tiene borrador local y revisó datos mínimos propuestos
+    Cuando el proveedor IA agota tiempo de espera tras consentimiento del candidato sobre datos revisados
+    Entonces borrador local sigue disponible y no se confirma afirmación no sustentada
 ```
 
 [English](../../03-behavior/BSD-009-preparation.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #4 integrado; 0.2.0 — escenarios concretos, revisión pendiente.

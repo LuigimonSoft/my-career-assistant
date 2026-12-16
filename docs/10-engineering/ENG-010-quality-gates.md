@@ -1,9 +1,9 @@
 # ENG-010 — Quality gates
 
-Status: Draft. SonarQube adoption requested by owner; thresholds proposed.
+Status: merged baseline; documentation revision pending. SonarQube adoption requested by owner; thresholds proposed.
 
 ## Policy
-MCA remains public to facilitate free code analysis. Evaluate SonarQube Cloud Free/OSS eligibility and Rust analyzer availability for the selected plan. Public visibility does not establish an open-source license. Configure the project and credentials outside Git. Do not commit tokens.
+MCA remains public to facilitate free code analysis. Evaluate SonarQube Cloud Free/OSS eligibility and Rust analyzer availability for the selected plan. The provisional proprietary license applies; public visibility does not establish an open-source license. Configure the project and credentials outside Git. Do not commit tokens.
 
 ## Proposed gates
 - rustfmt and Clippy pass (warnings denied for project code, documented exceptions).
@@ -27,3 +27,5 @@ Use GitHub Actions with pinned reviewed dependencies. Generate Rust coverage usi
 No application code, CI workflow, SonarQube project key or scan results are available yet.
 
 [Español](../es/10-engineering/ENG-010-quality-gates.md)
+
+History: 0.1.0 — 2026-12-16, PR #1 (merged); 0.2.0 — 2026-12-16, governance revision pending approval. License: provisional proprietary.

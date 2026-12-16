@@ -1,6 +1,6 @@
 # BSD-003 — Descubrimiento de ofertas
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.2.0 | Estado: revisión de línea base integrada — aprobación pendiente
 
 Actor principal: candidato; los servicios externos actúan mediante adaptadores autorizados cuando corresponda. Escenarios especificados, no ejecutados.
 
@@ -24,10 +24,10 @@ Característica: Descubrir o importar
     Cuando candidato busca con criterios o importa manualmente
     Entonces resultados normalizados se devuelven para procesar identidad
   @BDD-03-001-02
-  Escenario: Alternativa o fallo
-    Dado proveedor autorizado configurado o fuente manual suministrada
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces proveedor no autorizado no se consulta; importación manual sigue disponible
+  Escenario: Rechazar acceso a proveedor no autorizado
+    Dado hay proveedor no autorizado listado e importación manual disponible
+    Cuando el candidato intenta buscar mediante proveedor sin autorización
+    Entonces no se envía petición a ese proveedor y sigue disponible importación manual
 ```
 
 ## BEH-03-002 — Conservar procedencia
@@ -50,10 +50,10 @@ Característica: Conservar procedencia
     Cuando JDE normaliza publicación
     Entonces se conservan fuente, URL, hechos originales, fecha de observación e ID externo si existe
   @BDD-03-002-02
-  Escenario: Alternativa o fallo
+  Escenario: Rechazar URL de fuente malformada
     Dado se recibe publicación de fuente
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces ID ausente permanece ausente; entrada malformada se rechaza con diagnóstico seguro
+    Cuando JDE recibe una publicación con URL inválida
+    Entonces se rechaza la publicación malformada con diagnóstico seguro
 ```
 
 ## BEH-03-003 — Gestionar fallo parcial
@@ -76,10 +76,12 @@ Característica: Gestionar fallo parcial
     Cuando ejecución de descubrimiento termina o se reintenta
     Entonces resultados exitosos permanecen y fallo específico se informa; reintento no duplica observaciones
   @BDD-03-003-02
-  Escenario: Alternativa o fallo
-    Dado un proveedor tiene éxito y otro falla
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces cancelación detiene nuevas peticiones y conserva resultados confirmados
+  Escenario: Cancelar descubrimiento sin perder resultados
+    Dado una ejecución confirmó un resultado y otra petición está pendiente
+    Cuando el candidato cancela tras confirmar un resultado y antes de la siguiente petición
+    Entonces no comienza nueva petición y el resultado confirmado sigue disponible
 ```
 
 [English](../../03-behavior/BSD-003-discovery.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #4 integrado; 0.2.0 — escenarios concretos, revisión pendiente.

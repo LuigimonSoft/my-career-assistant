@@ -1,6 +1,6 @@
 # BSD-002 — CV y ATS
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.2.0 | Estado: revisión de línea base integrada — aprobación pendiente
 
 Actor principal: candidato; los servicios externos actúan mediante adaptadores autorizados cuando corresponda. Escenarios especificados, no ejecutados.
 
@@ -24,10 +24,10 @@ Característica: Adaptar CV
     Cuando candidato selecciona hechos y revisa borrador específico
     Entonces variante editable contiene solo hechos confirmados y cambios revisados
   @BDD-02-001-02
-  Escenario: Alternativa o fallo
-    Dado existen hechos confirmados y vacante
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces experiencia no sustentada se señala y no se confirma sin aprobación del usuario
+  Escenario: Rechazar experiencia no confirmada
+    Dado existen perfil y vacante
+    Cuando el candidato añade una afirmación no confirmada de cinco años de experiencia Rust
+    Entonces se señala la afirmación y no se guarda como hecho confirmado
 ```
 
 ## BEH-02-002 — Versionar y exportar
@@ -50,10 +50,10 @@ Característica: Versionar y exportar
     Cuando candidato solicita exportación en formato admitido
     Entonces versión distinta y artefacto exportado quedan asociados; versión enviada permanece inmutable
   @BDD-02-002-02
-  Escenario: Alternativa o fallo
+  Escenario: Gestionar permiso de exportación denegado
     Dado existe CV revisado
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces exportación fallida informa fallo y no marca candidatura enviada
+    Cuando el destino de exportación deniega permiso de escritura
+    Entonces se informa fallo de exportación y ninguna candidatura se marca enviada
 ```
 
 ## BEH-02-003 — Explicar estimación ATS
@@ -76,10 +76,12 @@ Característica: Explicar estimación ATS
     Cuando candidato solicita análisis
     Entonces informe explica compatibilidad estimada, palabras clave faltantes y problemas de formato sin garantía
   @BDD-02-003-02
-  Escenario: Alternativa o fallo
-    Dado existen CV y requisitos de vacante
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces texto ausente de vacante se informa como evidencia insuficiente
+  Escenario: Informar evidencia ATS insuficiente
+    Dado existe CV pero el texto de vacante está vacío
+    Cuando el candidato solicita análisis con texto de vacante vacío
+    Entonces el informe indica evidencia insuficiente y no inventa compatibilidad
 ```
 
 [English](../../03-behavior/BSD-002-resume-ats.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #4 integrado; 0.2.0 — escenarios concretos, revisión pendiente.

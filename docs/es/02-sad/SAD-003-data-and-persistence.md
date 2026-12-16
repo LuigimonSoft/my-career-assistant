@@ -1,6 +1,6 @@
 # SAD-003 — Datos y persistencia
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.1.0 | Estado: línea base integrada — PR #3
 
 ## Frontera de persistencia
 SQLite local, PostgreSQL futuro multiusuario. Puertos repositorio y unidad de trabajo expresan operaciones de dominio, no SQL ni tipos ORM. Evaluar SQLite en rquery-orm mediante prueba de concepto: migraciones, transacciones, claves foráneas, restricciones únicas, parámetros, concurrencia, rollback y conversiones de tipos. Si faltan capacidades, extender ORM o usar adaptador temporal sujeto a aprobación.
@@ -12,3 +12,5 @@ Activar claves foráneas SQLite por conexión; evaluar WAL y reintentos acotados
 Gestión de perfil, edición CV, candidaturas, preparación de entrevistas y notas funcionan sin red (RNF-01). Persistir antes de confirmar; búsqueda/IA de red fallan explícitamente sin perder cambios. Sincronización futura usa propiedad explícita, versiones y resolución de conflictos; fuera del MVP.
 
 [English](../../02-sad/SAD-003-data-and-persistence.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #3 (integrado; estado actualizado en revisión de gobernanza, sin cambio de requisitos).

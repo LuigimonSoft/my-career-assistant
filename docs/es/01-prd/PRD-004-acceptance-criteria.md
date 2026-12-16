@@ -1,6 +1,6 @@
 # PRD-004 — Criterios de aceptación
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.1.0 | Estado: línea base integrada — PR #2
 
 Escenarios de aceptación de producto, no pruebas ejecutadas. BSD/TSD completarán los casos negativos y trazabilidad detallada; los RNF se verifican también mediante PRD-002.
 
@@ -16,3 +16,5 @@ Escenarios de aceptación de producto, no pruebas ejecutadas. BSD/TSD completar�
 | AC-08 | RNF-01, RNF-03, RF-01-002 | Dados cambios locales offline, al reiniciar e inyectar fallo de escritura, cambios confirmados persisten, fallidos revierten e instantáneas intactas. |
 
 [English](../../01-prd/PRD-004-acceptance-criteria.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #2 (integrado; estado actualizado en revisión de gobernanza, sin cambio de requisitos).

@@ -1,6 +1,6 @@
 # SAD-002 — Domain and components
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.1.0 | Status: Merged baseline — PR #3
 
 ## Bounded contexts and ownership
 | Context | Owns | Requirements |
@@ -22,3 +22,5 @@ Version: 0.1.0 | Status: Draft — review required
 UI depends on contracts only. Native composition depends on application and adapters. Application depends on domain and contracts; infrastructure depends on application ports and domain types. Cross-context writes go through owning services; references use typed IDs. Application orchestrates atomic cross-context operations; no circular crate dependencies. Exact methods and properties belong in TDD-SPEC.
 
 [Español](../es/02-sad/SAD-002-domain-and-components.md)
+
+History: 0.1.0 — 2026-12-16, PR #3 (merged; status updated in governance review, no requirement change).

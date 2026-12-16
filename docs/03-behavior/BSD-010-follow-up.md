@@ -1,6 +1,6 @@
 # BSD-010 — Follow-up and metrics
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.2.0 | Status: merged baseline revision — approval pending
 
 Primary actor: candidate; external systems act through authorized adapters where applicable. Scenarios specified, not executed.
 
@@ -23,10 +23,10 @@ Feature: Record follow-up
     When candidate records communication, note, action or feedback
     Then record is linked to context and retrievable offline
   @BDD-10-001-02
-  Scenario: Alternative or failure
-    Given application or interview context exists
-    When the described alternative or failure condition occurs
-    Then invalid reference is rejected; failed save does not erase prior notes
+  Scenario: Reject missing follow-up context
+    Given prior notes exist and the target application does not exist
+    When the candidate attempts to save a note linked to a nonexistent application
+    Then the invalid reference is rejected and prior notes remain unchanged
 ```
 
 ## BEH-10-002 — Calculate metrics
@@ -48,10 +48,12 @@ Feature: Calculate metrics
     When candidate selects reporting period
     Then counts and rates reflect stored records with date range and defined denominators
   @BDD-10-002-02
-  Scenario: Alternative or failure
-    Given stored applications and interviews exist
-    When the described alternative or failure condition occurs
-    Then zero denominator displays not applicable, not a fabricated percentage
+  Scenario: Show undefined rate
+    Given stored records exist outside the selected reporting period
+    When the candidate selects a period containing zero applications
+    Then the rate with zero denominator is shown as not applicable
 ```
 
 [Español](../es/03-behavior/BSD-010-follow-up.md)
+
+History: 0.1.0 — 2026-12-16, PR #4 merged; 0.2.0 — concrete scenarios, review pending.

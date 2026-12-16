@@ -1,6 +1,6 @@
 # PRD-003 — Business rules
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.1.0 | Status: Merged baseline — PR #2
 
 | ID | Requirements | Rule |
 |---|---|---|
@@ -16,3 +16,5 @@ Version: 0.1.0 | Status: Draft — review required
 | BR-10 | RF-09-002, RF-11-002 | No optional remote AI transfer without consent; logs exclude sensitive payloads. |
 
 [Español](../es/01-prd/PRD-003-business-rules.md)
+
+History: 0.1.0 — 2026-12-16, PR #2 (merged; status updated in governance review, no requirement change).

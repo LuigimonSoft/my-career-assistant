@@ -1,6 +1,6 @@
 # BSD-005 — Job matching
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.2.0 | Status: merged baseline revision — approval pending
 
 Primary actor: candidate; external systems act through authorized adapters where applicable. Scenarios specified, not executed.
 
@@ -23,10 +23,12 @@ Feature: Explain fit
     When candidate requests fit assessment
     Then assessment identifies supporting facts, mandatory gaps and unknowns for user review
   @BDD-05-001-02
-  Scenario: Alternative or failure
-    Given profile and canonical vacancy exist
-    When the described alternative or failure condition occurs
-    Then missing evidence is unknown, not proof of mismatch; no automatic rejection
+  Scenario: Keep undocumented certification unknown
+    Given a profile exists without evidence of the required certification
+    When the vacancy requires a certification not documented in the profile
+    Then the assessment marks the certification evidence as unknown and does not reject the candidate automatically
 ```
 
 [Español](../es/03-behavior/BSD-005-matching.md)
+
+History: 0.1.0 — 2026-12-16, PR #4 merged; 0.2.0 — concrete scenarios, review pending.

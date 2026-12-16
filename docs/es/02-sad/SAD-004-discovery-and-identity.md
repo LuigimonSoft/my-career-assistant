@@ -1,6 +1,6 @@
 # SAD-004 — Descubrimiento e identidad de ofertas
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.1.0 | Estado: línea base integrada — PR #3
 
 ## Flujo JDE
 Puerto proveedor autorizado -> recuperación cancelable con límite de tasa -> normalización -> persistir observación mediante caso de uso JISI -> devolver resultado por proveedor. Importación manual sigue misma normalización. Conservar URL original, ID externo si existe, fecha, hechos de fuente y procedencia. Distinguir ausente de vacío. Fallo proveedor no descarta resultados exitosos. No se presupone automatización LinkedIn/Indeed.
@@ -26,3 +26,5 @@ Registrar publicador, empleador y agencia como roles distintos; fuente original 
 RF-03-001, RF-03-002, RF-03-003, RF-04-001, RF-04-002, RF-04-003, RF-04-004, RF-04-005, RF-05-001. Probar reintentos duplicados, ingestión concurrente, mismo título distintos puestos, coincidencias ambiguas, agencias contradictorias, corrección reversible y fallo parcial proveedor.
 
 [English](../../02-sad/SAD-004-discovery-and-identity.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #3 (integrado; estado actualizado en revisión de gobernanza, sin cambio de requisitos).
