@@ -29,29 +29,46 @@ Feature: Register application route
     Then same route duplicate is flagged and not silently created
 ```
 
-## BEH-07-002 — Track stage history
+## BEH-07-002 — Configure stages and track stage history
 
 - Requirement: RF-07-002
 - Rules: BR-02
 - Acceptance: AC-04
-- Precondition: application and configured stages exist.
-- Input and action: candidate records submission or stage transition.
-- Outcome: timestamped history and exact submitted resume reference are retained.
-- Alternative/error: invalid stage or resume reference is rejected; history is not overwritten.
+- Precondition: candidate can edit stage configuration; recording a transition requires an existing application.
+- Input and action: candidate creates, renames or reorders stages, saves configuration and records a submission or transition to a valid stage.
+- Outcome: saved configuration is retrievable after restart and stages are available for applications; timestamped history and exact submitted resume reference are retained.
+- Alternative/error: configuration with an empty stage name or a transition with a nonexistent stage or resume reference is rejected without changing valid configuration or overwriting history.
 - Numeric error: allocation pending technical catalog; do not expose internal details.
 
 ```gherkin
-Feature: Track stage history
+Feature: Configure stages and track stage history
   @BDD-07-002-01
-  Scenario: Primary outcome
-    Given application and configured stages exist
-    When candidate records submission or stage transition
+  Scenario: Record transition and preserve history
+    Given an application and configured stages exist
+    When the candidate records a submission with a valid resume version and a transition to a valid stage
     Then timestamped history and exact submitted resume reference are retained
   @BDD-07-002-02
-  Scenario: Alternative or failure
-    Given application and configured stages exist
-    When the described alternative or failure condition occurs
-    Then invalid stage or resume reference is rejected; history is not overwritten
+  Scenario: Reject invalid transition
+    Given an application with history and configured stages exist
+    When the candidate requests a transition to a nonexistent stage
+    Then the transition is rejected and history remains intact
+  @BDD-07-002-03
+  Scenario: Save custom stages
+    Given the candidate can edit stage configuration
+    When the candidate creates a stage named "Technical interview", renames it to "Technical assessment", reorders it and saves
+    And restarts the application
+    Then the stage "Technical assessment" appears in the saved order
+    And is available for selection in an application
+  @BDD-07-002-04
+  Scenario: Reject invalid configuration
+    Given a valid saved stage configuration exists
+    When the candidate attempts to save a stage with an empty name
+    Then the change is rejected and valid configuration remains intact
+  @BDD-07-002-05
+  Scenario: Reject invalid resume reference
+    Given an application with history exists
+    When the candidate records a submission with a nonexistent resume reference
+    Then the submission is rejected and history remains intact
 ```
 
 [Español](../es/03-behavior/BSD-007-applications.md)
