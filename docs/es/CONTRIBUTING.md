@@ -6,9 +6,9 @@ Aplicar desarrollo dirigido por especificaciones, DDD, SOLID, Clean Code, TDD (r
 
 Controles: rustfmt, Clippy, pruebas unitarias, de contrato, integración y BDD, cobertura, auditoría de dependencias y SonarQube Cloud cuando esté configurado. Ver [ENG-010](10-engineering/ENG-010-quality-gates.md).
 
-Repositorio público: usar datos sintéticos; nunca publicar datos personales, CV reales, credenciales, tokens ni logs de diagnóstico. Licencia pendiente; la visibilidad pública no equivale a una licencia de código abierto.
+Repositorio público: usar datos sintéticos; nunca publicar datos personales, CV reales, credenciales, tokens ni logs de diagnóstico. Se aplica licencia propietaria provisional; consultar ../../LICENSE.
 
-## Política de idiomas
-El inglés es la versión oficial. Cada documento Markdown tiene una traducción al español en `docs/es/`, con las mismas rutas relativas, identificadores, versiones, estados de aprobación y contratos técnicos. Los documentos de raíz se reflejan directamente en `docs/es/`; el README principal se llama PROJECT-README.md para distinguirlo del índice. Actualizar ambos idiomas en el mismo PR. En caso de discrepancia prevalece el inglés. La internacionalización de la aplicación es independiente (EN/ES/FR).
+## Idiomas
+Consultar la [política centralizada](README.md#política-de-idiomas).
 
 [English](../../CONTRIBUTING.md)

@@ -12,7 +12,7 @@
 - Registrar cambios arquitectónicos como propuestas ADR. No tratar propuestas como aprobadas.
 - Ejecutar controles aplicables y reportar resultados reales, incluidos fallos.
 
-## Política de idiomas
-El inglés es la versión oficial. Cada documento Markdown tiene una traducción al español en `docs/es/`, con las mismas rutas relativas, identificadores, versiones, estados de aprobación y contratos técnicos. Los documentos de raíz se reflejan directamente en `docs/es/`; el README principal se llama PROJECT-README.md para distinguirlo del índice. Actualizar ambos idiomas en el mismo PR. En caso de discrepancia prevalece el inglés. La internacionalización de la aplicación es independiente (EN/ES/FR).
+## Idiomas
+Consultar la [política centralizada](README.md#política-de-idiomas).
 
 [English](../../AGENTS.md)

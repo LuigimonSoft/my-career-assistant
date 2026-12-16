@@ -1,18 +1,19 @@
 # Documentación de MCA
 
-Estado: borrador. Los cambios requieren aprobación del propietario antes de integrarse en main.
+Estado por entrega; los cambios requieren aprobación del propietario antes de integrarse.
 
-## Orden de lectura
-1. [Alcance MVP](00-mvp/MVP-001-scope.md)
-2. [PRD — requisitos del producto](01-prd/PRD-000-product-requirements.md)
-3. [SAD — arquitectura de software](02-sad/SAD-000-software-architecture.md)
-4. [BSD — comportamiento y escenarios Gherkin](03-behavior/BSD-000-behavior-specification.md)
-5. DBD — diseño relacional y demostración 5FN (previsto)
-6. TDD-SPEC — componentes, propiedades, funciones y métodos (previsto)
-7. TSD — especificaciones de pruebas (previsto)
-8. ICD — interfaces (previsto)
-9. RTM — trazabilidad (previsto)
-10. IMP — plan de implementación (previsto)
+## Estado documental
+| Documento | Estado |
+|---|---|
+| [MVP](00-mvp/MVP-001-scope.md) | Integrado |
+| [PRD](01-prd/PRD-000-product-requirements.md) | Integrado |
+| [SAD](02-sad/SAD-000-software-architecture.md) | Integrado |
+| [BSD](03-behavior/BSD-000-behavior-specification.md) | Integrado; correcciones en revisión |
+| DBD, TDD-SPEC, TSD, ICD, RTM, IMP | Planeados |
+| PoC ORM/SQLite y corte vertical | Planeados |
+| [Gobernanza](10-engineering/ENG-011-documentation-governance.md) | En revisión |
+
+[Glosario](GLOSSARY.md) · [ADR](adr/README.md) · [Historial](CHANGELOG.md)
 
 ## Ingeniería
 - [Controles de calidad y SonarQube](10-engineering/ENG-010-quality-gates.md)
@@ -22,6 +23,6 @@ Estado: borrador. Los cambios requieren aprobación del propietario antes de int
 Toda la documentación es Markdown.
 
 ## Política de idiomas
-El inglés es la versión oficial. Cada documento Markdown tiene una traducción al español en `docs/es/`, con las mismas rutas relativas, identificadores, versiones, estados de aprobación y contratos técnicos. Los documentos de raíz se reflejan directamente en `docs/es/`; el README principal se llama PROJECT-README.md para distinguirlo del índice. Actualizar ambos idiomas en el mismo PR. En caso de discrepancia prevalece el inglés. La internacionalización de la aplicación es independiente (EN/ES/FR).
+El inglés es la versión oficial. Cada documento Markdown tiene una traducción al español en `docs/es/`, con las mismas rutas relativas, identificadores, versiones, estados de aprobación y contratos técnicos. Revisar equivalencia semántica y cada obligación, no solo IDs. Los documentos de raíz se reflejan directamente en `docs/es/`; el README principal se llama PROJECT-README.md para distinguirlo del índice. Actualizar ambos idiomas en el mismo PR. En caso de discrepancia prevalece el inglés. La internacionalización de la aplicación es independiente (EN/ES/FR).
 
 [English](../README.md)
