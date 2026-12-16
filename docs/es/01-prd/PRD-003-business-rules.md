@@ -1,6 +1,6 @@
 # PRD-003 — Reglas de negocio
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.1.0 | Estado: línea base integrada — PR #2
 
 | ID | Requisitos | Regla |
 |---|---|---|
@@ -16,3 +16,5 @@ Versión: 0.1.0 | Estado: borrador — revisión requerida
 | BR-10 | RF-09-002, RF-11-002 | Sin transferencia opcional a IA remota sin consentimiento; logs excluyen contenido sensible. |
 
 [English](../../01-prd/PRD-003-business-rules.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #2 (integrado; estado actualizado en revisión de gobernanza, sin cambio de requisitos).

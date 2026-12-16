@@ -1,6 +1,6 @@
 # PRD-002 — Non-functional requirements
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.1.0 | Status: Merged baseline — PR #2
 
 Unagreed thresholds will be defined in SAD; ENG-010 defines proposed gates, not results.
 
@@ -20,3 +20,5 @@ Unagreed thresholds will be defined in SAD; ENG-010 defines proposed gates, not 
 | RNF-12 | Provider compliance | Only authorized acquisition methods; respect provider quotas and terms; do not assume LinkedIn/Indeed access. | Review authorization and rate-limit/error tests per provider. |
 
 [Español](../es/01-prd/PRD-002-non-functional-requirements.md)
+
+History: 0.1.0 — 2026-12-16, PR #2 (merged; status updated in governance review, no requirement change).

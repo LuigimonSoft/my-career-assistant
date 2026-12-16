@@ -1,6 +1,6 @@
 # SAD-002 — Dominio y componentes
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.1.0 | Estado: línea base integrada — PR #3
 
 ## Contextos delimitados y propiedad
 | Contexto | Posee | Requisitos |
@@ -22,3 +22,5 @@ Versión: 0.1.0 | Estado: borrador — revisión requerida
 UI depende solo de contratos. Composición nativa depende de aplicación y adaptadores. Aplicación depende de dominio y contratos; infraestructura depende de puertos de aplicación y tipos de dominio. Escrituras entre contextos pasan por servicios propietarios; referencias usan IDs tipados. Aplicación orquesta operaciones atómicas entre contextos; sin dependencias circulares entre crates. Métodos y propiedades exactos pertenecen a TDD-SPEC.
 
 [English](../../02-sad/SAD-002-domain-and-components.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #3 (integrado; estado actualizado en revisión de gobernanza, sin cambio de requisitos).

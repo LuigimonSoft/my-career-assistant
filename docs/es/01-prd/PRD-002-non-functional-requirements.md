@@ -1,6 +1,6 @@
 # PRD-002 — Requisitos no funcionales
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.1.0 | Estado: línea base integrada — PR #2
 
 Los umbrales no acordados se definirán en SAD; ENG-010 establece controles propuestos, no resultados.
 
@@ -20,3 +20,5 @@ Los umbrales no acordados se definirán en SAD; ENG-010 establece controles prop
 | RNF-12 | Cumplimiento de proveedores | Solo adquisición autorizada; respetar cuotas y términos; no presuponer acceso LinkedIn/Indeed. | Revisar autorización y pruebas de límites/errores por proveedor. |
 
 [English](../../01-prd/PRD-002-non-functional-requirements.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #2 (integrado; estado actualizado en revisión de gobernanza, sin cambio de requisitos).

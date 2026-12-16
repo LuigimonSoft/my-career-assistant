@@ -1,6 +1,6 @@
 # PRD-001 — Functional requirements
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.1.0 | Status: Merged baseline — PR #2
 
 IDs are grouped by MVP capability; verification scenarios will be expanded in BSD/TSD.
 
@@ -86,3 +86,5 @@ IDs are grouped by MVP capability; verification scenarios will be expanded in BS
 | RF-11-003 | Support EN/ES/FR, detect system/browser locale, honor supported explicit preference and fall back to English. |
 
 [Español](../es/01-prd/PRD-001-functional-requirements.md)
+
+History: 0.1.0 — 2026-12-16, PR #2 (merged; status updated in governance review, no requirement change).
