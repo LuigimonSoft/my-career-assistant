@@ -34,3 +34,5 @@ A synthetic candidate can create a profile and resume, import duplicate job post
 
 ## Open decisions
 Approve scope and platform sequence; select first authorized job provider, CV export format, AI provider, license, detailed acceptance thresholds and persistence compatibility strategy. No implementation or test execution is claimed by this document.
+
+[Español](../es/00-mvp/MVP-001-scope.md)
