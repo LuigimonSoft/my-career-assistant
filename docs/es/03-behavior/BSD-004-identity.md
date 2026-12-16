@@ -26,8 +26,8 @@ Característica: Resolver identidad de vacante
   @BDD-04-001-02
   Escenario: Alternativa o fallo
     Dado dos publicaciones comparten evidencia corroborante de empleador y requisición
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces mismo título solo no permite unión automática; evidencia conflictiva provoca decisión distinta o revisión
+    Cuando JISI evalúa dos publicaciones con mismo título pero identificadores de requisición de empleadores distintos
+    Entonces no se fusionan automáticamente y se registra decisión distinta o de revisión
 ```
 
 ## BEH-04-002 — Revisar y corregir identidad
@@ -52,8 +52,8 @@ Característica: Revisar y corregir identidad
   @BDD-04-002-02
   Escenario: Alternativa o fallo
     Dado existe coincidencia ambigua o decisión previa de identidad
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces mapeo de candidaturas sin resolver bloquea corrección; cancelar no cambia nada
+    Cuando el candidato intenta separar sin asignar una candidatura a una vacante resultante
+    Entonces se bloquea la separación y referencias de candidaturas permanecen intactas
 ```
 
 ## BEH-04-003 — Inferir fuente original
@@ -78,8 +78,8 @@ Característica: Inferir fuente original
   @BDD-04-003-02
   Escenario: Alternativa o fallo
     Dado publicador directo y agencias tienen evidencia de fuente
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces primera observación sola es insuficiente; ausencia de evidencia produce origen desconocido
+    Cuando el candidato solicita análisis de origen cuando solo existen fechas de observación
+    Entonces se muestra origen desconocido en vez de inferirlo de primera fecha
 ```
 
 ## BEH-04-004 — Comparar vías de candidatura
@@ -104,8 +104,8 @@ Característica: Comparar vías de candidatura
   @BDD-04-004-02
   Escenario: Alternativa o fallo
     Dado varias vías tienen remuneración o condiciones distintas
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces sin selección automática de vía ni remuneración inventada
+    Cuando el candidato compara una vía sin salario con otra con salario declarado
+    Entonces se muestra salario desconocido y no se selecciona vía automáticamente
 ```
 
 ## BEH-04-005 — Ingestión idempotente
@@ -130,8 +130,8 @@ Característica: Ingestión idempotente
   @BDD-04-005-02
   Escenario: Alternativa o fallo
     Dado una observación ya fue confirmada
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces fallo transaccional no deja cambio parcial de identidad ni auditoría
+    Cuando se inyecta fallo de persistencia antes de confirmar transacción de identidad y auditoría
+    Entonces no se confirma cambio parcial de identidad ni auditoría
 ```
 
 [English](../../03-behavior/BSD-004-identity.md)

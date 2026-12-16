@@ -26,8 +26,8 @@ Característica: Gestionar relaciones
   @BDD-06-001-02
   Escenario: Alternativa o fallo
     Dado candidato tiene información de organización o reclutador
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces canal inválido o destino inexistente se rechaza sin relación huérfana
+    Cuando el candidato vincula contacto a candidatura inexistente
+    Entonces se rechaza vínculo inválido y no se guarda relación huérfana
 ```
 
 [English](../../03-behavior/BSD-006-relationships.md)

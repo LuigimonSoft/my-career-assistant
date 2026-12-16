@@ -26,8 +26,8 @@ Característica: Descubrir o importar
   @BDD-03-001-02
   Escenario: Alternativa o fallo
     Dado proveedor autorizado configurado o fuente manual suministrada
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces proveedor no autorizado no se consulta; importación manual sigue disponible
+    Cuando el candidato intenta buscar mediante proveedor sin autorización
+    Entonces no se envía petición a ese proveedor y sigue disponible importación manual
 ```
 
 ## BEH-03-002 — Conservar procedencia
@@ -52,8 +52,8 @@ Característica: Conservar procedencia
   @BDD-03-002-02
   Escenario: Alternativa o fallo
     Dado se recibe publicación de fuente
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces ID ausente permanece ausente; entrada malformada se rechaza con diagnóstico seguro
+    Cuando JDE recibe una publicación con URL inválida
+    Entonces se rechaza la publicación malformada con diagnóstico seguro
 ```
 
 ## BEH-03-003 — Gestionar fallo parcial
@@ -78,8 +78,8 @@ Característica: Gestionar fallo parcial
   @BDD-03-003-02
   Escenario: Alternativa o fallo
     Dado un proveedor tiene éxito y otro falla
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces cancelación detiene nuevas peticiones y conserva resultados confirmados
+    Cuando el candidato cancela tras confirmar un resultado y antes de la siguiente petición
+    Entonces no comienza nueva petición y el resultado confirmado sigue disponible
 ```
 
 [English](../../03-behavior/BSD-003-discovery.md)

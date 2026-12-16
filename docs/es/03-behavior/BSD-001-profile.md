@@ -26,8 +26,8 @@ Característica: Guardar hechos confirmados
   @BDD-01-001-02
   Escenario: Alternativa o fallo
     Dado El candidato tiene perfil local
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces fechas inválidas o campos obligatorios ausentes se rechazan sin escrituras parciales
+    Cuando el candidato introduce fecha inicial 2025-06-01 y final 2024-06-01
+    Entonces se rechaza la experiencia y no se guarda registro parcial
 ```
 
 ## BEH-01-002 — Corregir o eliminar hechos
@@ -52,8 +52,8 @@ Característica: Corregir o eliminar hechos
   @BDD-01-002-02
   Escenario: Alternativa o fallo
     Dado un hecho del perfil está referenciado por un CV enviado
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces cancelar aviso deja registros intactos; política de borrado por privacidad sigue abierta
+    Cuando el candidato solicita eliminar el hecho referenciado y cancela el aviso de dependencia
+    Entonces el perfil y CV enviado permanecen intactos
 ```
 
 [English](../../03-behavior/BSD-001-profile.md)

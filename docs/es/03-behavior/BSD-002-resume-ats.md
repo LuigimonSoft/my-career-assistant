@@ -26,8 +26,8 @@ Característica: Adaptar CV
   @BDD-02-001-02
   Escenario: Alternativa o fallo
     Dado existen hechos confirmados y vacante
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces experiencia no sustentada se señala y no se confirma sin aprobación del usuario
+    Cuando el candidato añade una afirmación no confirmada de cinco años de experiencia Rust
+    Entonces se señala la afirmación y no se guarda como hecho confirmado
 ```
 
 ## BEH-02-002 — Versionar y exportar
@@ -52,8 +52,8 @@ Característica: Versionar y exportar
   @BDD-02-002-02
   Escenario: Alternativa o fallo
     Dado existe CV revisado
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces exportación fallida informa fallo y no marca candidatura enviada
+    Cuando el destino de exportación deniega permiso de escritura
+    Entonces se informa fallo de exportación y ninguna candidatura se marca enviada
 ```
 
 ## BEH-02-003 — Explicar estimación ATS
@@ -78,8 +78,8 @@ Característica: Explicar estimación ATS
   @BDD-02-003-02
   Escenario: Alternativa o fallo
     Dado existen CV y requisitos de vacante
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces texto ausente de vacante se informa como evidencia insuficiente
+    Cuando el candidato solicita análisis con texto de vacante vacío
+    Entonces el informe indica evidencia insuficiente y no inventa compatibilidad
 ```
 
 [English](../../03-behavior/BSD-002-resume-ats.md)

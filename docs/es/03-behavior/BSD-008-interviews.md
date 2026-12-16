@@ -26,8 +26,8 @@ Característica: Gestionar agenda de entrevistas
   @BDD-08-001-02
   Escenario: Alternativa o fallo
     Dado existen candidatura y etapa
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces hora local ambigua requiere desambiguación; fecha o etapa inválida se rechaza
+    Cuando el candidato agenda entrevista a las 01:30 del 2026-11-01 en America/Toronto sin elegir desplazamiento UTC
+    Entonces la aplicación solicita desambiguación y no guarda instante ambiguo
 ```
 
 ## BEH-08-002 — Entregar recordatorio local
@@ -52,8 +52,8 @@ Característica: Entregar recordatorio local
   @BDD-08-002-02
   Escenario: Alternativa o fallo
     Dado entrevista agendada tiene recordatorio y permiso de plataforma
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces permiso denegado o entrega omitida detectable se muestra; entrega con app cerrada no garantizada
+    Cuando el sistema operativo deniega permiso de notificación al vencer el recordatorio
+    Entonces se muestra fallo de entrega detectable y se conserva historial
 ```
 
 [English](../../03-behavior/BSD-008-interviews.md)

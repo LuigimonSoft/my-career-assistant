@@ -26,8 +26,8 @@ Característica: Explicar compatibilidad
   @BDD-05-001-02
   Escenario: Alternativa o fallo
     Dado existen perfil y vacante canónica
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces evidencia ausente es desconocida, no prueba de incompatibilidad; sin rechazo automático
+    Cuando la vacante exige certificación no documentada en perfil
+    Entonces la evaluación marca evidencia de certificación desconocida y no rechaza automáticamente
 ```
 
 [English](../../03-behavior/BSD-005-matching.md)

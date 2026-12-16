@@ -26,8 +26,8 @@ Característica: Preparar materiales de entrevista
   @BDD-09-001-02
   Escenario: Alternativa o fallo
     Dado existe entrevista o vacante
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces contexto ausente se rechaza; borradores locales sobreviven fallo remoto
+    Cuando el candidato intenta guardar notas de preparación para entrevista o vacante inexistente
+    Entonces se rechaza contexto inválido y se conservan borradores locales existentes
 ```
 
 ## BEH-09-002 — Solicitar ayuda IA opcional
@@ -52,8 +52,8 @@ Característica: Solicitar ayuda IA opcional
   @BDD-09-002-02
   Escenario: Alternativa o fallo
     Dado candidato revisó datos mínimos propuestos
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces fallo proveedor conserva borrador; afirmaciones no sustentadas no se aceptan como hechos confirmados
+    Cuando el proveedor IA agota tiempo de espera tras consentimiento del candidato sobre datos revisados
+    Entonces borrador local sigue disponible y no se confirma afirmación no sustentada
 ```
 
 [English](../../03-behavior/BSD-009-preparation.md)

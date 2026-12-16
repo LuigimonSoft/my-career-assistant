@@ -25,8 +25,8 @@ Feature: Tailor resume
   @BDD-02-001-02
   Scenario: Alternative or failure
     Given confirmed profile facts and a vacancy exist
-    When the described alternative or failure condition occurs
-    Then unsupported experience is flagged and cannot become a confirmed fact without user confirmation
+    When the candidate adds an unconfirmed claim of five years of Rust experience
+    Then the claim is flagged and is not saved as a confirmed fact
 ```
 
 ## BEH-02-002 — Version and export
@@ -50,8 +50,8 @@ Feature: Version and export
   @BDD-02-002-02
   Scenario: Alternative or failure
     Given a reviewed resume exists
-    When the described alternative or failure condition occurs
-    Then failed export reports failure and does not mark an application submitted
+    When the export destination denies write permission
+    Then the export failure is reported and no application is marked submitted
 ```
 
 ## BEH-02-003 — Explain ATS estimate
@@ -75,8 +75,8 @@ Feature: Explain ATS estimate
   @BDD-02-003-02
   Scenario: Alternative or failure
     Given resume and vacancy requirements exist
-    When the described alternative or failure condition occurs
-    Then missing vacancy text is reported as insufficient evidence
+    When the candidate requests analysis with empty vacancy text
+    Then the report identifies insufficient evidence and does not invent compatibility
 ```
 
 [Español](../es/03-behavior/BSD-002-resume-ats.md)

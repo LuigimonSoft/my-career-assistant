@@ -26,8 +26,8 @@ Característica: Registrar vía de candidatura
   @BDD-07-001-02
   Escenario: Alternativa o fallo
     Dado existen vacante canónica y vía seleccionada
-    Cuando ocurre la condición alternativa o de fallo descrita
-    Entonces duplicado de misma vía se señala y no se crea silenciosamente
+    Cuando el candidato intenta registrar segunda candidatura para misma vacante y vía
+    Entonces se muestra aviso de duplicado y no se crea segunda candidatura silenciosamente
 ```
 
 ## BEH-07-002 — Configurar etapas y registrar historial

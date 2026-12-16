@@ -25,8 +25,8 @@ Feature: Discover or import
   @BDD-03-001-02
   Scenario: Alternative or failure
     Given authorized provider configured or manual source supplied
-    When the described alternative or failure condition occurs
-    Then unauthorized provider is not queried; manual import remains available
+    When the candidate attempts a search through a provider without authorization
+    Then no request is sent to that provider and manual import remains available
 ```
 
 ## BEH-03-002 — Preserve provenance
@@ -50,8 +50,8 @@ Feature: Preserve provenance
   @BDD-03-002-02
   Scenario: Alternative or failure
     Given a source posting is received
-    When the described alternative or failure condition occurs
-    Then missing ID remains absent; malformed input is rejected with safe diagnostic
+    When JDE receives a posting with an invalid URL
+    Then the malformed posting is rejected with a safe diagnostic
 ```
 
 ## BEH-03-003 — Handle partial failure
@@ -75,8 +75,8 @@ Feature: Handle partial failure
   @BDD-03-003-02
   Scenario: Alternative or failure
     Given one provider succeeds and another fails
-    When the described alternative or failure condition occurs
-    Then cancellation stops new requests and preserves committed results
+    When the candidate cancels the run after one result is committed and before the next request
+    Then no new request starts and the committed result remains available
 ```
 
 [Español](../es/03-behavior/BSD-003-discovery.md)

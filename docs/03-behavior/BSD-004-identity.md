@@ -25,8 +25,8 @@ Feature: Resolve vacancy identity
   @BDD-04-001-02
   Scenario: Alternative or failure
     Given two postings share corroborating employer and requisition evidence
-    When the described alternative or failure condition occurs
-    Then same title alone cannot cause automatic merge; conflicting evidence triggers distinct or review decision
+    When JISI evaluates two postings with the same title but different employer requisition identifiers
+    Then the postings are not automatically merged and a distinct or review decision is recorded
 ```
 
 ## BEH-04-002 — Review and correct identity
@@ -50,8 +50,8 @@ Feature: Review and correct identity
   @BDD-04-002-02
   Scenario: Alternative or failure
     Given an ambiguous match or prior identity decision exists
-    When the described alternative or failure condition occurs
-    Then unresolved application mapping blocks correction; cancellation changes nothing
+    When the candidate attempts a split without assigning an application to a resulting vacancy
+    Then the split is blocked and existing application references remain unchanged
 ```
 
 ## BEH-04-003 — Infer original source
@@ -75,8 +75,8 @@ Feature: Infer original source
   @BDD-04-003-02
   Scenario: Alternative or failure
     Given direct publisher and agencies have source evidence
-    When the described alternative or failure condition occurs
-    Then earliest observation alone is insufficient; absent evidence yields unknown origin
+    When the candidate requests origin analysis when only observation dates are available
+    Then the origin is shown as unknown rather than inferred from the earliest date
 ```
 
 ## BEH-04-004 — Compare application routes
@@ -100,8 +100,8 @@ Feature: Compare application routes
   @BDD-04-004-02
   Scenario: Alternative or failure
     Given multiple routes have different compensation or terms
-    When the described alternative or failure condition occurs
-    Then no automatic route selection or fabricated compensation
+    When the candidate compares a route with missing salary against a route with a stated salary
+    Then the missing salary is shown as unknown and no route is selected automatically
 ```
 
 ## BEH-04-005 — Idempotent ingestion
@@ -125,8 +125,8 @@ Feature: Idempotent ingestion
   @BDD-04-005-02
   Scenario: Alternative or failure
     Given an observation has already been committed
-    When the described alternative or failure condition occurs
-    Then transaction failure leaves no partial identity or audit change
+    When a persistence failure is injected before the identity and audit transaction commits
+    Then no partial identity or audit change is committed
 ```
 
 [Español](../es/03-behavior/BSD-004-identity.md)

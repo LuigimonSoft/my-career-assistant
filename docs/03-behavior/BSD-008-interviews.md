@@ -25,8 +25,8 @@ Feature: Manage interview schedule
   @BDD-08-001-02
   Scenario: Alternative or failure
     Given application and stage exist
-    When the described alternative or failure condition occurs
-    Then ambiguous local time requires disambiguation; invalid date or stage is rejected
+    When the candidate schedules an interview at 01:30 on 2026-11-01 in America/Toronto without choosing an offset
+    Then the application requests disambiguation and does not save an ambiguous instant
 ```
 
 ## BEH-08-002 — Deliver local reminder
@@ -50,8 +50,8 @@ Feature: Deliver local reminder
   @BDD-08-002-02
   Scenario: Alternative or failure
     Given scheduled interview has reminder and platform permission
-    When the described alternative or failure condition occurs
-    Then denied permission or detectable missed delivery is shown; closed-app delivery not guaranteed
+    When the operating system denies notification permission when the reminder becomes due
+    Then the detectable delivery failure is shown and interview history is retained
 ```
 
 [Español](../es/03-behavior/BSD-008-interviews.md)

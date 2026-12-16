@@ -25,8 +25,8 @@ Feature: Explain fit
   @BDD-05-001-02
   Scenario: Alternative or failure
     Given profile and canonical vacancy exist
-    When the described alternative or failure condition occurs
-    Then missing evidence is unknown, not proof of mismatch; no automatic rejection
+    When the vacancy requires a certification not documented in the profile
+    Then the assessment marks the certification evidence as unknown and does not reject the candidate automatically
 ```
 
 [Español](../es/03-behavior/BSD-005-matching.md)

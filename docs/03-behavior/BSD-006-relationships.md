@@ -25,8 +25,8 @@ Feature: Manage relationships
   @BDD-06-001-02
   Scenario: Alternative or failure
     Given candidate has organization or recruiter information
-    When the described alternative or failure condition occurs
-    Then invalid channel or nonexistent target is rejected without orphan relation
+    When the candidate links a contact to a nonexistent application
+    Then the invalid link is rejected and no orphan relation is saved
 ```
 
 [Español](../es/03-behavior/BSD-006-relationships.md)

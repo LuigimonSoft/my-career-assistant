@@ -25,8 +25,8 @@ Feature: Register application route
   @BDD-07-001-02
   Scenario: Alternative or failure
     Given canonical vacancy and selected route exist
-    When the described alternative or failure condition occurs
-    Then same route duplicate is flagged and not silently created
+    When the candidate attempts to register a second application for the same vacancy and route
+    Then a duplicate warning is shown and no second application is silently created
 ```
 
 ## BEH-07-002 — Configure stages and track stage history

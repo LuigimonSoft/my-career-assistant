@@ -25,8 +25,8 @@ Feature: Prepare interview materials
   @BDD-09-001-02
   Scenario: Alternative or failure
     Given interview or vacancy exists
-    When the described alternative or failure condition occurs
-    Then missing context is rejected; local drafts survive remote failure
+    When the candidate attempts to save preparation notes for a nonexistent interview or vacancy
+    Then the invalid context is rejected and existing local drafts are preserved
 ```
 
 ## BEH-09-002 — Request optional AI help
@@ -50,8 +50,8 @@ Feature: Request optional AI help
   @BDD-09-002-02
   Scenario: Alternative or failure
     Given candidate has reviewed the proposed minimum data payload
-    When the described alternative or failure condition occurs
-    Then provider failure retains draft; unsupported claims are not accepted as confirmed facts
+    When the AI provider times out after the candidate consents to the reviewed payload
+    Then the local draft remains available and no unsupported claim is confirmed
 ```
 
 [Español](../es/03-behavior/BSD-009-preparation.md)
