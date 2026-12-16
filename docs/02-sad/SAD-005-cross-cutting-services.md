@@ -1,6 +1,6 @@
 # SAD-005 — Cross-cutting services
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.1.0 | Status: Merged baseline — PR #3
 
 ## Errors and localization
 Propose stable six-digit TMMSSS numeric codes: T category, MM registered module, SSS sequence. Categories: 1 domain, 2 warning, 3 information, 4 success, 5 infrastructure, 6 security, 7 validation. Registry must prevent reuse and distinguish module IDs from PRD capability IDs. Typed internal errors map to safe boundary DTO (code, message key, safe arguments, correlation ID); no raw SQL/provider messages. Localize EN/ES/FR using explicit supported preference then ordered system/browser preferences, exact/base language and English fallback. Regional formatting separate from message language.
@@ -12,3 +12,5 @@ Threat boundaries: untrusted webview/IPC, imported files and provider text, loca
 Keyboard access, visible focus, accessible labels and non-color-only status indicators for essential workflows. Validate on supported desktop platforms.
 
 [Español](../es/02-sad/SAD-005-cross-cutting-services.md)
+
+History: 0.1.0 — 2026-12-16, PR #3 merged; status updated, no requirement change.
