@@ -25,8 +25,8 @@ Característica: Resolver identidad de vacante
     Entonces una vacante canónica vincula dos publicaciones separadas
   @BDD-04-001-02
   Escenario: No fusionar solo por título
-    Dado dos publicaciones tienen mismo título pero identificadores de requisición distintos
-    Cuando JISI evalúa dos publicaciones con mismo título pero identificadores de requisición de empleadores distintos
+    Dado dos publicaciones del mismo empleador tienen el mismo título pero identificadores de requisición distintos
+    Cuando JISI evalúa ambas publicaciones
     Entonces no se fusionan automáticamente y se registra decisión distinta o de revisión
 ```
 

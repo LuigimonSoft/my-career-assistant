@@ -8,7 +8,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 ES = DOCS / "es"
-ID = re.compile(r"\b(?:MVP-F\d{2}|RF-\d{2}-\d{3}|RNF-\d{2}|BR-\d{2}|AC-\d{2}|BEH-\d{2}-\d{3}|BDD-\d{2}-\d{3}-\d{2}|ADR-\d{3})\b")
+ID = re.compile(r"\b(?:MVP-F\d{2}|RF-\d{2}-\d{3}|RNF-\d{2}|BR-\d{2}|AC-\d{2}|BEH-\d{2}-\d{3}|BDD-\d{2}-\d{3}-\d{2}|(?:ADR|MVP|PRD|SAD|BSD|ENG|DBD|TDD-SPEC|TSD|ICD|RTM|IMP)-\d{3})\b")
 VERSION = re.compile(r"^(?:Version|Versión):\s*(\d+\.\d+\.\d+)", re.M)
 LINK = re.compile(r"!?\[[^\]\n]*\]\(([^)\n]+)\)")
 PLACEHOLDERS = (

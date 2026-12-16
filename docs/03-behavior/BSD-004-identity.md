@@ -24,8 +24,8 @@ Feature: Resolve vacancy identity
     Then one canonical vacancy links two separate postings
   @BDD-04-001-02
   Scenario: Do not merge on title alone
-    Given two postings have the same title but different requisition identifiers
-    When JISI evaluates two postings with the same title but different employer requisition identifiers
+    Given two postings from the same employer have the same title but different requisition identifiers
+    When JISI evaluates both postings
     Then the postings are not automatically merged and a distinct or review decision is recorded
 ```
 
