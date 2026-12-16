@@ -1,0 +1,82 @@
+# BSD-003 — Job discovery
+
+Version: 0.1.0 | Status: Draft — review required
+
+Primary actor: candidate; external systems act through authorized adapters where applicable. Scenarios specified, not executed.
+
+## BEH-03-001 — Discover or import
+
+- Requirement: RF-03-001
+- Rules: BR-09
+- Acceptance: AC-02
+- Precondition: authorized provider configured or manual source supplied.
+- Input and action: candidate searches with criteria or imports manually.
+- Outcome: normalized results are returned for identity processing.
+- Alternative/error: unauthorized provider is not queried; manual import remains available.
+- Numeric error: allocation pending technical catalog; do not expose internal details.
+
+```gherkin
+Feature: Discover or import
+  @BDD-03-001-01
+  Scenario: Primary outcome
+    Given authorized provider configured or manual source supplied
+    When candidate searches with criteria or imports manually
+    Then normalized results are returned for identity processing
+  @BDD-03-001-02
+  Scenario: Alternative or failure
+    Given authorized provider configured or manual source supplied
+    When the described alternative or failure condition occurs
+    Then unauthorized provider is not queried; manual import remains available
+```
+
+## BEH-03-002 — Preserve provenance
+
+- Requirement: RF-03-002
+- Rules: —
+- Acceptance: AC-02
+- Precondition: a source posting is received.
+- Input and action: JDE normalizes posting.
+- Outcome: source, URL, original facts, observation timestamp and external ID if available are preserved.
+- Alternative/error: missing ID remains absent; malformed input is rejected with safe diagnostic.
+- Numeric error: allocation pending technical catalog; do not expose internal details.
+
+```gherkin
+Feature: Preserve provenance
+  @BDD-03-002-01
+  Scenario: Primary outcome
+    Given a source posting is received
+    When JDE normalizes posting
+    Then source, URL, original facts, observation timestamp and external ID if available are preserved
+  @BDD-03-002-02
+  Scenario: Alternative or failure
+    Given a source posting is received
+    When the described alternative or failure condition occurs
+    Then missing ID remains absent; malformed input is rejected with safe diagnostic
+```
+
+## BEH-03-003 — Handle partial failure
+
+- Requirement: RF-03-003
+- Rules: BR-09
+- Acceptance: AC-02
+- Precondition: one provider succeeds and another fails.
+- Input and action: discovery run finishes or is retried.
+- Outcome: successful results remain and provider-specific failure is reported; retry creates no duplicate observations.
+- Alternative/error: cancellation stops new requests and preserves committed results.
+- Numeric error: allocation pending technical catalog; do not expose internal details.
+
+```gherkin
+Feature: Handle partial failure
+  @BDD-03-003-01
+  Scenario: Primary outcome
+    Given one provider succeeds and another fails
+    When discovery run finishes or is retried
+    Then successful results remain and provider-specific failure is reported; retry creates no duplicate observations
+  @BDD-03-003-02
+  Scenario: Alternative or failure
+    Given one provider succeeds and another fails
+    When the described alternative or failure condition occurs
+    Then cancellation stops new requests and preserves committed results
+```
+
+[Español](../es/03-behavior/BSD-003-discovery.md)
