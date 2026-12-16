@@ -5,7 +5,7 @@ Estado: borrador. Los cambios requieren aprobación del propietario antes de int
 ## Orden de lectura
 1. [Alcance MVP](00-mvp/MVP-001-scope.md)
 2. [PRD — requisitos del producto](01-prd/PRD-000-product-requirements.md)
-3. SAD — arquitectura (previsto)
+3. [SAD — arquitectura de software](02-sad/SAD-000-software-architecture.md)
 4. BSD — comportamiento y escenarios Gherkin (previsto)
 5. DBD — diseño relacional y demostración 5FN (previsto)
 6. TDD-SPEC — componentes, propiedades, funciones y métodos (previsto)
