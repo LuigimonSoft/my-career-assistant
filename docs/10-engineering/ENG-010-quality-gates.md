@@ -25,3 +25,5 @@ Use GitHub Actions with pinned reviewed dependencies. Generate Rust coverage usi
 
 ## Status
 No application code, CI workflow, SonarQube project key or scan results are available yet.
+
+[Español](../es/10-engineering/ENG-010-quality-gates.md)
