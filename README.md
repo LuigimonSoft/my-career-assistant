@@ -12,3 +12,8 @@ See [documentation index](docs/README.md) and [MVP scope](docs/00-mvp/MVP-001-sc
 
 ## Status
 Documentation phase; no production implementation yet. Public repository; license decision pending. Do not commit personal data or secrets.
+
+## Documentation language
+English is the canonical documentation language. Maintain a Spanish translation in `docs/es/` for every Markdown document, mirroring paths under `docs/` (root documents are mirrored directly under `docs/es/`, with the root README named `PROJECT-README.md` to avoid collision with the documentation index). Keep document IDs, versions, approval status, code identifiers and technical contracts identical. Update both languages in the same pull request; English prevails if discrepancies arise. Application localization remains independent (EN/ES/FR).
+
+[Español](docs/es/PROJECT-README.md)
