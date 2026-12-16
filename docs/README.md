@@ -4,7 +4,7 @@ Status: draft. Changes require owner approval before merge into main.
 
 ## Reading order
 1. [MVP scope](00-mvp/MVP-001-scope.md)
-2. PRD — product requirements (planned)
+2. [PRD — product requirements](01-prd/PRD-000-product-requirements.md)
 3. SAD — software architecture (planned)
 4. BSD — behavior and Gherkin scenarios (planned)
 5. DBD — relational design and 5NF proof (planned)
