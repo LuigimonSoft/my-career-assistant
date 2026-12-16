@@ -1,6 +1,6 @@
 # SAD-007 — Decisiones y trazabilidad
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.2.0 | Estado: línea base integrada; revisión documental pendiente
 
 ## Registro ADR propuesto
 | ID | Decisión | Alternativa / consecuencia |
@@ -29,3 +29,5 @@ Todos ADR propuestos, no aprobaciones de implementación. Los registros MADR ind
 Carencias ORM -> prueba concepto; falsas uniones identidad -> revisión/evidencia/corrección reversible; restricciones proveedores -> ingestión autorizada/manual; recordatorios offline -> prueba plataforma; privacidad IA -> consentimiento/minimización; divergencia traducción -> revisión bilingüe semántica, no solo IDs. Después BSD amplía comportamiento, DBD demuestra 5FN, TDD-SPEC define métodos/propiedades exactos, TSD define verificación ejecutable, RTM completa trazabilidad bidireccional.
 
 [English](../../02-sad/SAD-007-decisions-and-traceability.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #3 (integrado); 0.2.0 — 2026-12-16, revisión de gobernanza pendiente de aprobación. Licencia: propietaria provisional.

@@ -1,6 +1,6 @@
 # SAD-007 — Decisions and traceability
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.2.0 | Status: merged baseline; documentation revision pending
 
 ## Proposed ADR register
 | ID | Decision | Alternative / consequence |
@@ -29,3 +29,5 @@ All ADRs proposed, not implementation approvals. Individual MADR records are mai
 ORM gaps -> proof of concept; identity false merges -> review/evidence/reversible correction; provider restrictions -> authorized/manual ingestion; offline reminders -> platform proof; AI privacy -> consent/minimization; translation drift -> semantic bilingual review, not IDs alone. Next BSD expands behavior, DBD proves 5NF, TDD-SPEC defines exact methods/properties, TSD defines executable verification, RTM completes bidirectional traceability.
 
 [Español](../es/02-sad/SAD-007-decisions-and-traceability.md)
+
+History: 0.1.0 — 2026-12-16, PR #3 (merged); 0.2.0 — 2026-12-16, governance revision pending approval. License: provisional proprietary.

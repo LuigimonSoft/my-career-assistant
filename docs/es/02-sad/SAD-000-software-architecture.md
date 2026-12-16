@@ -1,6 +1,6 @@
 # SAD-000 — Arquitectura de software
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.2.0 | Estado: línea base integrada; revisión documental pendiente
 
 ## Alcance y motivadores
 Base: [MVP-001](../00-mvp/MVP-001-scope.md), [PRD](../01-prd/PRD-000-product-requirements.md), [ENG-010](../10-engineering/ENG-010-quality-gates.md). El MVP es una aplicación local de escritorio; web, móvil y sincronización son objetivos futuros, no capacidades entregadas.
@@ -21,3 +21,5 @@ Consultar SAD-007 para ADR propuestos, riesgos y mapeo de requisitos. Proveedor,
 - [Decisiones y trazabilidad](SAD-007-decisions-and-traceability.md)
 
 [English](../../02-sad/SAD-000-software-architecture.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #3 (integrado); 0.2.0 — 2026-12-16, revisión de gobernanza pendiente de aprobación. Licencia: propietaria provisional.

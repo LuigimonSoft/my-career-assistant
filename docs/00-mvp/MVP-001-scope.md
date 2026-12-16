@@ -1,6 +1,6 @@
 # MVP-001 — Product scope
 
-Version: 0.1.0 | Status: Draft — owner review required
+Version: 0.2.0 | Status: merged baseline — PR #1; documentation revision pending
 
 ## Goal
 Enable a candidate to complete a real job-search cycle locally, from professional profile to opportunity discovery, application tracking, interview preparation and feedback.
@@ -33,6 +33,8 @@ Cloud multiuser deployment, cross-device sync, mobile release, automatic phone r
 A synthetic candidate can create a profile and resume, import duplicate job postings from two sources without duplicate canonical jobs, preserve agency/source evidence, tailor a CV without invented facts, record an application, schedule an interview, prepare notes and record feedback. Local core operations survive restart and offline use. Error code stays stable across EN/ES/FR. No secret or private data appears in logs. Applicable unit, BDD, contract and integration tests and quality gates pass.
 
 ## Open decisions
-Approve scope and platform sequence; select first authorized job provider, CV export format, AI provider, license, detailed acceptance thresholds and persistence compatibility strategy. No implementation or test execution is claimed by this document.
+Approve scope and platform sequence; select first authorized job provider, CV export format, AI provider, detailed acceptance thresholds and persistence compatibility strategy. No implementation or test execution is claimed by this document.
 
 [Español](../es/00-mvp/MVP-001-scope.md)
+
+History: 0.1.0 — 2026-12-16, PR #1 (merged); 0.2.0 — 2026-12-16, governance revision pending approval. License: provisional proprietary.

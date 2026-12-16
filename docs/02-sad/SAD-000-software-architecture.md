@@ -1,6 +1,6 @@
 # SAD-000 — Software architecture
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.2.0 | Status: merged baseline; documentation revision pending
 
 ## Scope and drivers
 Baseline: [MVP-001](../00-mvp/MVP-001-scope.md), [PRD](../01-prd/PRD-000-product-requirements.md), [ENG-010](../10-engineering/ENG-010-quality-gates.md). The MVP is a local desktop application; web, mobile and synchronization are future deployment targets, not delivered capabilities.
@@ -21,3 +21,5 @@ See SAD-007 for proposed ADRs, risks and requirement mapping. Open provider, exp
 - [Decisions and traceability](SAD-007-decisions-and-traceability.md)
 
 [Español](../es/02-sad/SAD-000-software-architecture.md)
+
+History: 0.1.0 — 2026-12-16, PR #3 (merged); 0.2.0 — 2026-12-16, governance revision pending approval. License: provisional proprietary.
