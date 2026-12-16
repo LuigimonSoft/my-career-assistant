@@ -6,7 +6,7 @@ Los umbrales no acordados se definirán en SAD; ENG-010 establece controles prop
 
 | ID | Área | Requisito | Verificación prevista |
 |---|---|---|---|
-| RNF-01 | Sin conexión | Los flujos locales esenciales funcionan sin red; las funciones de red fallan explícitamente sin perder cambios locales. | Desconectar red, editar y reiniciar; comparar registros; intentar búsqueda. |
+| RNF-01 | Sin conexión | Los flujos locales esenciales de gestión del perfil, edición de CV, candidaturas, preparación de entrevistas y notas deben funcionar sin conexión a la red; las funciones que requieren conexión deben fallar de forma explícita sin perder los cambios locales. | Desconectar red, editar y reiniciar; comparar registros; intentar búsqueda. |
 | RNF-02 | Persistencia | Usar SQLite local; diseñar relaciones en 5FN y evaluar soporte rquery-orm y paridad PostgreSQL antes de fijar adaptadores. | Revisar claves candidatas y dependencias de reunión; ejecutar contratos al implementar. |
 | RNF-03 | Integridad | Escrituras atómicas para cambios relacionados y auditoría; rechazar referencias inválidas; fallos no dejan estado parcial confirmado. | Inyectar fallo de persistencia y verificar rollback e integridad referencial. |
 | RNF-04 | Privacidad | Minimizar datos personales; informar transferencias externas y obtener consentimiento antes de enviar datos a IA opcional; no publicar fixtures reales. | Inspeccionar peticiones con consentimiento denegado y concedido; revisar fixtures. |
