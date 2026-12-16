@@ -10,3 +10,5 @@ Public repository: use synthetic fixtures, never publish personal information, r
 
 ## Documentation language
 English is the canonical documentation language. Maintain a Spanish translation in `docs/es/` for every Markdown document, mirroring paths under `docs/` (root documents are mirrored directly under `docs/es/`, with the root README named `PROJECT-README.md` to avoid collision with the documentation index). Keep document IDs, versions, approval status, code identifiers and technical contracts identical. Update both languages in the same pull request; English prevails if discrepancies arise. Application localization remains independent (EN/ES/FR).
+
+[Español](docs/es/CONTRIBUTING.md)
