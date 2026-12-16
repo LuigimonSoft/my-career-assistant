@@ -4,7 +4,7 @@ Trabajar en ramas de revisión. Nunca fusionar en main sin aprobación expresa d
 
 Aplicar desarrollo dirigido por especificaciones, DDD, SOLID, Clean Code, TDD (rojo/verde/refactorización) y BDD (Gherkin). Definir contratos antes de implementar. Mantener equivalencia entre SQLite y PostgreSQL; justificar 5FN mediante claves candidatas y dependencias.
 
-Controles: rustfmt, Clippy, pruebas unitarias, de contrato, integración y BDD, cobertura, auditoría de dependencias y SonarQube Cloud cuando esté configurado. Ver [ENG-010](10-engineering/ENG-010-quality-gates.md).
+Controles: rustfmt, Clippy, pruebas unitarias, de contrato, integración y BDD, cobertura, auditoría de dependencias y SonarQube Cloud cuando esté configurado. Ver [controles de calidad](10-engineering/ENG-010-quality-gates.md).
 
 Repositorio público: usar datos sintéticos; nunca publicar datos personales, CV reales, credenciales, tokens ni logs de diagnóstico. Se aplica licencia propietaria provisional; consultar ../../LICENSE.
 
