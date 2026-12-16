@@ -11,3 +11,6 @@
 - Respect provider permissions, offline behavior and user privacy. No secrets or real user records in the public repository.
 - Record architectural changes as ADR proposals. Do not treat proposed decisions as approved.
 - Run applicable quality gates and report actual results, including failures.
+
+## Documentation language
+English is the canonical documentation language. Maintain a Spanish translation in `docs/es/` for every Markdown document, mirroring paths under `docs/` (root documents are mirrored directly under `docs/es/`, with the root README named `PROJECT-README.md` to avoid collision with the documentation index). Keep document IDs, versions, approval status, code identifiers and technical contracts identical. Update both languages in the same pull request; English prevails if discrepancies arise. Application localization remains independent (EN/ES/FR).
