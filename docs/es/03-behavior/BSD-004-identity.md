@@ -1,6 +1,6 @@
 # BSD-004 — Identidad e inteligencia de fuentes
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.2.0 | Estado: revisión de línea base integrada — aprobación pendiente
 
 Actor principal: candidato; los servicios externos actúan mediante adaptadores autorizados cuando corresponda. Escenarios especificados, no ejecutados.
 
@@ -24,8 +24,8 @@ Característica: Resolver identidad de vacante
     Cuando JISI evalúa ambas
     Entonces una vacante canónica vincula dos publicaciones separadas
   @BDD-04-001-02
-  Escenario: Alternativa o fallo
-    Dado dos publicaciones comparten evidencia corroborante de empleador y requisición
+  Escenario: No fusionar solo por título
+    Dado dos publicaciones tienen mismo título pero identificadores de requisición distintos
     Cuando JISI evalúa dos publicaciones con mismo título pero identificadores de requisición de empleadores distintos
     Entonces no se fusionan automáticamente y se registra decisión distinta o de revisión
 ```
@@ -50,8 +50,8 @@ Característica: Revisar y corregir identidad
     Cuando candidato revisa evidencia y confirma unión o separación
     Entonces corrección auditada, decisiones previas conservadas y referencias de candidaturas válidas o reasignadas explícitamente
   @BDD-04-002-02
-  Escenario: Alternativa o fallo
-    Dado existe coincidencia ambigua o decisión previa de identidad
+  Escenario: Bloquear separación con referencias sin resolver
+    Dado una decisión previa de identidad tiene candidatura vinculada
     Cuando el candidato intenta separar sin asignar una candidatura a una vacante resultante
     Entonces se bloquea la separación y referencias de candidaturas permanecen intactas
 ```
@@ -76,8 +76,8 @@ Característica: Inferir fuente original
     Cuando candidato solicita análisis de origen
     Entonces origen probable se muestra con evidencia e incertidumbre; empleador, publicador y agencias tienen roles distintos
   @BDD-04-003-02
-  Escenario: Alternativa o fallo
-    Dado publicador directo y agencias tienen evidencia de fuente
+  Escenario: Informar origen desconocido
+    Dado solo existen fechas de observación de dos publicaciones
     Cuando el candidato solicita análisis de origen cuando solo existen fechas de observación
     Entonces se muestra origen desconocido en vez de inferirlo de primera fecha
 ```
@@ -102,8 +102,8 @@ Característica: Comparar vías de candidatura
     Cuando candidato abre comparación de vías
     Entonces condiciones conocidas muestran moneda, período y procedencia; valores desconocidos o contradictorios explícitos
   @BDD-04-004-02
-  Escenario: Alternativa o fallo
-    Dado varias vías tienen remuneración o condiciones distintas
+  Escenario: Conservar salario desconocido
+    Dado existen dos vías y solo una declara salario
     Cuando el candidato compara una vía sin salario con otra con salario declarado
     Entonces se muestra salario desconocido y no se selecciona vía automáticamente
 ```
@@ -128,10 +128,12 @@ Característica: Ingestión idempotente
     Cuando misma observación se envía de nuevo, incluidos reintentos concurrentes
     Entonces se devuelve resultado existente sin duplicar observación; observación modificada se conserva separadamente
   @BDD-04-005-02
-  Escenario: Alternativa o fallo
-    Dado una observación ya fue confirmada
+  Escenario: Revertir cambios de identidad
+    Dado se está persistiendo una observación nueva en transacción de identidad y auditoría
     Cuando se inyecta fallo de persistencia antes de confirmar transacción de identidad y auditoría
     Entonces no se confirma cambio parcial de identidad ni auditoría
 ```
 
 [English](../../03-behavior/BSD-004-identity.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #4 integrado; 0.2.0 — escenarios concretos, revisión pendiente.

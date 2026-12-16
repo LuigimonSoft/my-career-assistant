@@ -1,6 +1,6 @@
 # BSD-008 — Entrevistas y calendario
 
-Versión: 0.1.0 | Estado: borrador — revisión requerida
+Versión: 0.2.0 | Estado: revisión de línea base integrada — aprobación pendiente
 
 Actor principal: candidato; los servicios externos actúan mediante adaptadores autorizados cuando corresponda. Escenarios especificados, no ejecutados.
 
@@ -24,8 +24,8 @@ Característica: Gestionar agenda de entrevistas
     Cuando candidato agenda, reprograma o cancela con tipo, participantes y zona horaria
     Entonces estado actual e historial de agenda se conservan con contexto de zona horaria
   @BDD-08-001-02
-  Escenario: Alternativa o fallo
-    Dado existen candidatura y etapa
+  Escenario: Desambiguar hora local de entrevista
+    Dado existen candidatura y etapa de entrevista
     Cuando el candidato agenda entrevista a las 01:30 del 2026-11-01 en America/Toronto sin elegir desplazamiento UTC
     Entonces la aplicación solicita desambiguación y no guarda instante ambiguo
 ```
@@ -50,10 +50,12 @@ Característica: Entregar recordatorio local
     Cuando vence recordatorio mientras runtime compatible disponible
     Entonces se intenta notificación local y registra resultado detectable; historial conservado
   @BDD-08-002-02
-  Escenario: Alternativa o fallo
-    Dado entrevista agendada tiene recordatorio y permiso de plataforma
+  Escenario: Informar permiso de recordatorio denegado
+    Dado vence recordatorio agendado y el sistema operativo deniega permiso de notificación
     Cuando el sistema operativo deniega permiso de notificación al vencer el recordatorio
     Entonces se muestra fallo de entrega detectable y se conserva historial
 ```
 
 [English](../../03-behavior/BSD-008-interviews.md)
+
+Historial: 0.1.0 — 2026-12-16, PR #4 integrado; 0.2.0 — escenarios concretos, revisión pendiente.

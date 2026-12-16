@@ -1,6 +1,6 @@
 # BSD-002 — Resume and ATS
 
-Version: 0.1.0 | Status: Draft — review required
+Version: 0.2.0 | Status: merged baseline revision — approval pending
 
 Primary actor: candidate; external systems act through authorized adapters where applicable. Scenarios specified, not executed.
 
@@ -23,8 +23,8 @@ Feature: Tailor resume
     When candidate selects facts and reviews job-specific draft
     Then editable variant contains only confirmed facts and reviewed edits
   @BDD-02-001-02
-  Scenario: Alternative or failure
-    Given confirmed profile facts and a vacancy exist
+  Scenario: Reject unconfirmed experience
+    Given a candidate profile and vacancy exist
     When the candidate adds an unconfirmed claim of five years of Rust experience
     Then the claim is flagged and is not saved as a confirmed fact
 ```
@@ -48,7 +48,7 @@ Feature: Version and export
     When candidate requests export in a supported format
     Then distinct version and exported artifact are associated; submitted version remains immutable
   @BDD-02-002-02
-  Scenario: Alternative or failure
+  Scenario: Handle denied export permission
     Given a reviewed resume exists
     When the export destination denies write permission
     Then the export failure is reported and no application is marked submitted
@@ -73,10 +73,12 @@ Feature: Explain ATS estimate
     When candidate requests analysis
     Then report explains estimated compatibility, missing keywords and formatting concerns without guarantee
   @BDD-02-003-02
-  Scenario: Alternative or failure
-    Given resume and vacancy requirements exist
+  Scenario: Report insufficient ATS evidence
+    Given a resume exists but the vacancy text is empty
     When the candidate requests analysis with empty vacancy text
     Then the report identifies insufficient evidence and does not invent compatibility
 ```
 
 [Español](../es/03-behavior/BSD-002-resume-ats.md)
+
+History: 0.1.0 — 2026-12-16, PR #4 merged; 0.2.0 — concrete scenarios, review pending.
