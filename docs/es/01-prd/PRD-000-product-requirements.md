@@ -5,6 +5,8 @@ Versión: 0.2.0 | Estado: línea base integrada; revisión documental pendiente
 ## Objetivo y alcance
 MCA permite a una persona gestionar localmente un ciclo de búsqueda laboral, desde perfil y CV hasta descubrimiento, candidatura, entrevista y seguimiento. El usuario controla las decisiones; no se garantiza contratación ni superar ATS. Base: [MVP-001](../00-mvp/MVP-001-scope.md).
 
+Terminología: [glosario](../GLOSSARY.md), incluidos RF (requisito funcional) y BR (regla de negocio).
+
 ## Actores
 Candidato (principal); proveedor autorizado de ofertas e IA opcional (sistemas externos); reclutador y empleador (entidades registradas, no usuarios del MVP).
 

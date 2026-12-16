@@ -9,7 +9,7 @@ Proposed modular monolith with DDD bounded contexts, Clean Architecture and hexa
 ## Views
 The companion documents provide context/container/component views, deployment, data, JDE/JISI, cross-cutting concerns and verification. These are design proposals; no implementation is implied.
 ## Decisions
-See SAD-007 for proposed ADRs, risks and requirement mapping. Open provider, export format, AI vendor, ORM compatibility, license and platform validation sequence remain unresolved.
+See SAD-007 for proposed ADRs, risks and requirement mapping. Open provider, export format, AI vendor, ORM compatibility and platform validation sequence remain unresolved.
 
 ## Documents
 - [Context and containers](SAD-001-context-and-containers.md)

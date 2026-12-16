@@ -5,6 +5,8 @@ Version: 0.2.0 | Status: merged baseline; documentation revision pending
 ## Goal and scope
 MCA enables a person to manage a local job-search cycle from profile and resume through discovery, application, interview and follow-up. The user controls decisions; no hiring or ATS passage is guaranteed. Baseline: [MVP-001](../00-mvp/MVP-001-scope.md).
 
+Terminology: [glossary](../GLOSSARY.md), including RF (functional requirement) and BR (business rule).
+
 ## Actors
 Candidate (primary); authorized job provider and optional AI (external systems); recruiter and employer (recorded entities, not MVP users).
 

@@ -21,6 +21,7 @@ Enable a candidate to complete a real job-search cycle locally, from professiona
 | MVP-F11 | Foundations | Numbered errors, structured redacted logs, audit, EN/ES/FR localization, automatic detection and English fallback. |
 
 ## JDE and JISI
+JDE (Job Discovery Engine) and JISI (Job Identity & Source Intelligence): see the [glossary](../GLOSSARY.md).
 JDE retrieves and normalizes authorized sources; JISI resolves canonical identity, retains source-specific facts and evidence, records uncertainty, and permits correction. Compare direct and agency routes using known terms, compensation and source evidence; unknown facts remain unknown. LinkedIn/Indeed automated access is not assumed. Reprocessing must not create duplicates.
 
 ## Platform and constraints
@@ -33,7 +34,7 @@ Cloud multiuser deployment, cross-device sync, mobile release, automatic phone r
 A synthetic candidate can create a profile and resume, import duplicate job postings from two sources without duplicate canonical jobs, preserve agency/source evidence, tailor a CV without invented facts, record an application, schedule an interview, prepare notes and record feedback. Local core operations survive restart and offline use. Error code stays stable across EN/ES/FR. No secret or private data appears in logs. Applicable unit, BDD, contract and integration tests and quality gates pass.
 
 ## Open decisions
-Approve scope and platform sequence; select first authorized job provider, CV export format, AI provider, detailed acceptance thresholds and persistence compatibility strategy. No implementation or test execution is claimed by this document.
+Confirm platform sequence; select first authorized job provider, CV export format, AI provider, detailed acceptance thresholds and persistence compatibility strategy. No implementation or test execution is claimed by this document.
 
 [Español](../es/00-mvp/MVP-001-scope.md)
 

@@ -9,7 +9,7 @@ Monolito modular propuesto con contextos delimitados DDD, arquitectura limpia y 
 ## Vistas
 Los documentos complementarios incluyen vistas de contexto/contenedores/componentes, despliegue, datos, JDE/JISI, aspectos transversales y verificación. Son propuestas de diseño; no implican implementación.
 ## Decisiones
-Consultar SAD-007 para ADR propuestos, riesgos y mapeo de requisitos. Proveedor, formato de exportación, proveedor IA, compatibilidad ORM, licencia y secuencia de validación de plataformas siguen abiertos.
+Consultar SAD-007 para ADR propuestos, riesgos y mapeo de requisitos. Proveedor, formato de exportación, proveedor IA, compatibilidad ORM y secuencia de validación de plataformas siguen abiertos.
 
 ## Documentos
 - [Contexto y contenedores](SAD-001-context-and-containers.md)

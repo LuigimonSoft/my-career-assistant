@@ -9,6 +9,6 @@ Language policy: [index](../README.md#language-policy).
 - Record changes and approval PRs in [changelog](../../CHANGELOG.md). Increment versions for semantic changes; independent of product releases. Proposed ADRs are not automatically accepted by merge.
 - Record individual ADRs in MADR format; preserve superseded decisions.
 - Next technical validation: rquery-orm/SQLite PoC for connections, types, FK, migrations, transactions, rollback, concurrency and Tokio; then profile → save → restart → read vertical slice, with minimal specification and tests before code. Revise documents using evidence.
-- CI plan: Rust validator for links, translations, IDs, references, versions, statuses and Gherkin syntax; human review for semantic equivalence and coverage. Not implemented yet.
+- Initial CI checker uses Python standard library for file links, translation pairing, ID parity, version parity and generic Gherkin placeholders. A Rust validator and full syntax/reference/status checks remain planned; human review is required for semantics and coverage. CI execution must be confirmed separately.
 
 [Español](../es/10-engineering/ENG-011-documentation-governance.md)
