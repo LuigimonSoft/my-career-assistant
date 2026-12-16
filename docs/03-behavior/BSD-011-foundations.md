@@ -1,0 +1,82 @@
+# BSD-011 — Foundations
+
+Version: 0.1.0 | Status: Draft — review required
+
+Primary actor: candidate; external systems act through authorized adapters where applicable. Scenarios specified, not executed.
+
+## BEH-11-001 — Return safe errors
+
+- Requirement: RF-11-001
+- Rules: BR-08
+- Acceptance: AC-07
+- Precondition: a known failure occurs.
+- Input and action: application reports failure across boundary.
+- Outcome: stable numeric code, localized safe message and correlation ID are returned; diagnostic details remain separate.
+- Alternative/error: unknown internal failure maps to safe fallback without raw SQL or provider payload.
+- Numeric error: allocation pending technical catalog; do not expose internal details.
+
+```gherkin
+Feature: Return safe errors
+  @BDD-11-001-01
+  Scenario: Primary outcome
+    Given a known failure occurs
+    When application reports failure across boundary
+    Then stable numeric code, localized safe message and correlation ID are returned; diagnostic details remain separate
+  @BDD-11-001-02
+  Scenario: Alternative or failure
+    Given a known failure occurs
+    When the described alternative or failure condition occurs
+    Then unknown internal failure maps to safe fallback without raw SQL or provider payload
+```
+
+## BEH-11-002 — Audit and diagnose
+
+- Requirement: RF-11-002
+- Rules: BR-10
+- Acceptance: AC-06
+- Precondition: material state change or failure occurs.
+- Input and action: application commits or reports failure.
+- Outcome: structured diagnostic log is redacted; successful material change has audit record.
+- Alternative/error: failed transaction leaves no success audit; no CV, notes, phones, emails or tokens in diagnostics.
+- Numeric error: allocation pending technical catalog; do not expose internal details.
+
+```gherkin
+Feature: Audit and diagnose
+  @BDD-11-002-01
+  Scenario: Primary outcome
+    Given material state change or failure occurs
+    When application commits or reports failure
+    Then structured diagnostic log is redacted; successful material change has audit record
+  @BDD-11-002-02
+  Scenario: Alternative or failure
+    Given material state change or failure occurs
+    When the described alternative or failure condition occurs
+    Then failed transaction leaves no success audit; no CV, notes, phones, emails or tokens in diagnostics
+```
+
+## BEH-11-003 — Select locale
+
+- Requirement: RF-11-003
+- Rules: BR-08
+- Acceptance: AC-07
+- Precondition: system or browser locale preferences are available.
+- Input and action: application starts or user sets explicit supported preference.
+- Outcome: EN/ES/FR messages follow explicit preference then ordered supported preferences then English fallback; error code unchanged.
+- Alternative/error: unsupported locale falls back to English if no supported preference; regional formatting remains separate.
+- Numeric error: allocation pending technical catalog; do not expose internal details.
+
+```gherkin
+Feature: Select locale
+  @BDD-11-003-01
+  Scenario: Primary outcome
+    Given system or browser locale preferences are available
+    When application starts or user sets explicit supported preference
+    Then EN/ES/FR messages follow explicit preference then ordered supported preferences then English fallback; error code unchanged
+  @BDD-11-003-02
+  Scenario: Alternative or failure
+    Given system or browser locale preferences are available
+    When the described alternative or failure condition occurs
+    Then unsupported locale falls back to English if no supported preference; regional formatting remains separate
+```
+
+[Español](../es/03-behavior/BSD-011-foundations.md)

@@ -6,7 +6,7 @@ Status: draft. Changes require owner approval before merge into main.
 1. [MVP scope](00-mvp/MVP-001-scope.md)
 2. [PRD — product requirements](01-prd/PRD-000-product-requirements.md)
 3. [SAD — software architecture](02-sad/SAD-000-software-architecture.md)
-4. BSD — behavior and Gherkin scenarios (planned)
+4. [BSD — behavior and Gherkin scenarios](03-behavior/BSD-000-behavior-specification.md)
 5. DBD — relational design and 5NF proof (planned)
 6. TDD-SPEC — components, properties, functions and methods (planned)
 7. TSD — test specifications (planned)
