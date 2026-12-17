@@ -8,10 +8,11 @@ Status is tracked per deliverable; changes require owner approval before merge.
 | [MVP](00-mvp/MVP-001-scope.md) | Merged |
 | [PRD](01-prd/PRD-000-product-requirements.md) | Merged |
 | [SAD](02-sad/SAD-000-software-architecture.md) | Merged |
-| [BSD](03-behavior/BSD-000-behavior-specification.md) | Merged; corrections in review |
+| [BSD](03-behavior/BSD-000-behavior-specification.md) | Merged |
 | DBD, TDD-SPEC, TSD, ICD, RTM, IMP | Planned |
-| ORM/SQLite PoC and vertical slice | Planned |
-| [Governance](10-engineering/ENG-011-documentation-governance.md) | In review |
+| [SQLite PoC](10-engineering/ENG-012-sqlite-poc.md) | In review |
+| Temporary adapters and vertical slice | Planned |
+| [Governance](10-engineering/ENG-011-documentation-governance.md) | Merged |
 
 [Glossary](GLOSSARY.md) · [ADRs](adr/README.md) · [Changelog](../CHANGELOG.md)
 
