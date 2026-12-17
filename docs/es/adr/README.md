@@ -1,6 +1,6 @@
 # Registro de decisiones arquitectónicas
 
-Formato MADR. Los ocho ADR siguen propuestos; fusionar el SAD no demuestra su validación ni aprobación individual.
+Formato MADR. Los primeros ocho ADR siguen propuestos; fusionar el SAD no demuestra su validación ni aprobación individual.
 
 | ID | Decisión | Estado |
 |---|---|---|
@@ -12,5 +12,7 @@ Formato MADR. Los ocho ADR siguen propuestos; fusionar el SAD no demuestra su va
 | [ADR-006](ADR-006-errors-logs-i18n.md) | Errores, logs y localización | Propuesto |
 | [ADR-007](ADR-007-optional-ai.md) | IA opcional | Propuesto |
 | [ADR-008](ADR-008-transactions-history.md) | Transacciones e historial | Propuesto |
+
+| [ADR-009](ADR-009-temporary-persistence-adapters.md) | Adaptadores temporales | Dirección aceptada; registro en revisión |
 
 [English](../../adr/README.md)

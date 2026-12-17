@@ -8,10 +8,11 @@ Estado por entrega; los cambios requieren aprobación del propietario antes de i
 | [MVP](00-mvp/MVP-001-scope.md) | Integrado |
 | [PRD](01-prd/PRD-000-product-requirements.md) | Integrado |
 | [SAD](02-sad/SAD-000-software-architecture.md) | Integrado |
-| [BSD](03-behavior/BSD-000-behavior-specification.md) | Integrado; correcciones en revisión |
+| [BSD](03-behavior/BSD-000-behavior-specification.md) | Integrado |
 | DBD, TDD-SPEC, TSD, ICD, RTM, IMP | Planeados |
-| PoC ORM/SQLite y corte vertical | Planeados |
-| [Gobernanza](10-engineering/ENG-011-documentation-governance.md) | En revisión |
+| [PoC SQLite](10-engineering/ENG-012-sqlite-poc.md) | En revisión |
+| Adaptadores temporales y corte vertical | Planeados |
+| [Gobernanza](10-engineering/ENG-011-documentation-governance.md) | Integrado |
 
 [Glosario](GLOSSARY.md) · [ADR](adr/README.md) · [Historial](CHANGELOG.md)
 

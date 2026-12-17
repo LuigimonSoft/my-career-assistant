@@ -1,6 +1,6 @@
 # Architecture decision records
 
-MADR format. All eight ADRs remain proposed; merging SAD does not demonstrate their validation or individual approval.
+MADR format. The first eight ADRs remain proposed; merging SAD does not demonstrate their validation or individual approval.
 
 | ID | Decision | Status |
 |---|---|---|
@@ -12,5 +12,7 @@ MADR format. All eight ADRs remain proposed; merging SAD does not demonstrate th
 | [ADR-006](ADR-006-errors-logs-i18n.md) | Errors, logs and localization | Proposed |
 | [ADR-007](ADR-007-optional-ai.md) | Optional AI | Proposed |
 | [ADR-008](ADR-008-transactions-history.md) | Transactions and history | Proposed |
+
+| [ADR-009](ADR-009-temporary-persistence-adapters.md) | Temporary adapters | Direction accepted; record under review |
 
 [Español](../es/adr/README.md)

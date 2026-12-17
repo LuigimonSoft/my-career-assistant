@@ -5,6 +5,7 @@ use std::{path::PathBuf, time::Duration};
 #[derive(Debug)]
 pub enum Error {
     InvalidName,
+    InvalidSkill,
     Database(rusqlite::Error),
     Worker(tokio::task::JoinError),
 }
@@ -93,6 +94,9 @@ impl Store {
         if name.trim().is_empty() {
             return Err(Error::InvalidName);
         }
+        if skill.trim().is_empty() {
+            return Err(Error::InvalidSkill);
+        }
         self.run(move |conn| {
             let tx = conn.transaction()?;
             tx.execute(
@@ -110,6 +114,9 @@ impl Store {
     }
 
     pub async fn add_skill(&self, id: String, skill: String) -> Result<(), Error> {
+        if skill.trim().is_empty() {
+            return Err(Error::InvalidSkill);
+        }
         self.run(move |conn| {
             conn.execute(
                 "INSERT INTO profile_skill(profile_id, skill) VALUES (?1, ?2)",
